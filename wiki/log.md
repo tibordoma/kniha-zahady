@@ -1,0 +1,62 @@
+# Log
+
+Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záznamy pribúdajú na koniec. Každý sa začína riadkom `## [RRRR-MM-DD] druh | téma`, aby sa dal nájsť príkazom `grep "^## \[" wiki/log.md | tail -5`. Druhy: založenie, plán, rešerš, písanie, kontrola, lint, oprava.
+
+## [2026-12-14] založenie | Kniha rozbalená a založená LLM wiki
+
+**Urobené**
+- Archív `zahady.zip` + `.z01 – .z03` rozbalený do `typst/` (381 súborov, všetky prešli kontrolou CRC). Delené časti archívu sú z pracovného stromu odstránené, v histórii gitu ostávajú.
+- Kniha sa z `typst/main.typ` preloží bez chýb (balík `typst` 0.15.2 pre Python, šablóna `@preview/bookly:5.1.1`; písmo Lato v prostredí chýbalo, sadzba teda nebola kontrolovaná vizuálne).
+- Založená štruktúra `CLAUDE.md`, `raw/`, `wiki/` podľa vzoru LLM Wiki (A. Karpathy).
+- Stránky kapitol, prípadov, osôb, obrázkov a zoznam prameňov sú **vygenerované skriptom z textu knihy**: podkapitoly, verdikty, mosty, karty prípadov, karty osobností, popisy obrázkov, citácie. Údaje sa pri tom proti prameňom znova neoverovali.
+- Ručne napísané: `rozhodnutia.md` (z predhovoru, `main.typ`, `styl.typ` a pokynov autora), `styl/hlas.md` (úryvky z kap. 1 a 2), `styl/jazyk.md`, `styl/drift.md` (prázdny), stránky pojmov.
+
+**Otvorené**
+- Etalón: navrhnuté kap. 1 a 2. Čaká sa na potvrdenie autora. *(vyriešené, pozri nižšie)*
+- Mosty: do kap. 28 stojí most k ďalšej kapitole **pred** verdiktom, od kap. 29 **za** ním (kap. 30 verdikt nemá) (tak to opisuje aj predhovor: „Za verdiktom nasleduje niekedy krátky most“). Zjednotiť, alebo nechať?
+- Webová verzia: fotografie z Cottingley (`01-01`, `01-02`, `01-05`, `01-06`) sú v EÚ chránené a nemajú náhradu cez `podla-verzie`. Náhradu má zatiaľ len kap. 5.
+- Súbory obrázkov, ktoré text nepoužíva: `ch37/37-05-spektrum-gulovy-blesk.png`, `ch39/39-04-cock-lane-1762.jpg`, `ch39/39-05-epworth.jpg` (a `obalka.png`/`.svg`, ktoré sú zrejme zdrojmi obálky).
+- Prechyľovanie ženských priezvisk je zistené z textu. Autor ho ani prípadné výnimky zatiaľ výslovne nepotvrdil (`styl/jazyk.md`).
+- Komentár v `main.typ` pri kap. 13 („sem patria aj krycie spomienky“) je už splnený: krycie spomienky sú vysvetlené v rámčeku o Strieberovi a v texte za ním. Pracovné komentáre v `main.typ` treba prečistiť, keď to autor schváli.
+- Stránky osôb, prípadov a miest zatiaľ nemajú overené údaje so značkami ISTÉ / SPORNÉ / NEOVERENÉ. Dopĺňajú sa pri práci s kapitolou.
+
+## [2026-12-14] oprava | Odpovede autora na otvorené otázky
+
+**Urobené**
+- Etalón kap. 1 a 2 potvrdený. Umiestnenie mostov a webová verzia Cottingley ostávajú, ako sú. Všetko je zapísané v `rozhodnutia.md`.
+- Zmazané nepoužité súbory obrázkov:
+  - `ch39/39-04-cock-lane-1762.jpg` a `ch39/39-05-epworth.jpg` boli bajtovo zhodné kópie `ch39b/39b-03-english-credulity.jpg` a `ch39b/39b-05-epworth.jpg`. Zrejme zvyšok po oddelení kap. 39b.
+  - `ch37/37-05-spektrum-gulovy-blesk.png` nebol obrázok, ale chybová HTML stránka Wikimedie (sťahovanie zlyhalo).
+- Prechyľovanie: prax zistená z textu je zapísaná v `styl/jazyk.md` (vrátane výnimky pre Salem 1692). Text knihy sa nemenil.
+
+**Otvorené**
+- Pôvodne zamýšľaný obrázok 37-05 (spektrum): či ho nahradiť schémou súvislého a čiarového spektra k rámčeku *Ako to funguje?* v kap. 37. Rozhodne autor.
+
+## [2026-12-14] písanie | Kap. 37: schéma spektier (obr. 37-05)
+
+**Urobené**
+- Nová schéma `typst/obrazky/ch37/37-05-spektra.svg`: súvislé spektrum žiarovky a čiarové spektrá vodíka a sodíka. Spodný pás je vymyslený príklad skúmaného svetla. Schéma je vložená pred rámček *Ako to funguje?* v podkapitole o hypotézach a v rámčeku pribudol len odkaz „(obrázok~@fig:spektra)“. Iný text kapitoly sa nemenil.
+- Schému posúdil nezávislý recenzent (odborník na optickú spektroskopiu), ktorý sledoval aj prekrývanie. Polohy a farby čiar sú správne, vizuálne sa nič neprekrýva a obrázok nezdvojuje výklad inde v knihe (kap. 2 má len jednovetú zmienku o spektrometroch).
+- Podľa posudku opravené:
+  - riadok „Neznáme svetlo“ premenovaný na „Skúmané svetlo (vymyslený príklad)“, aby ho čitateľ nepovažoval za meranie z Hessdalenu;
+  - nadpis zmenený na „Spektrum prezradí, ktoré prvky svietia“;
+  - pri sodíku je jedna čiara, popis vysvetľuje, že v skutočnosti sú dve;
+  - fialové čiary zosvetlené, pás žiarovky menej stmavený;
+  - popis vysvetľuje prerušované spojnice.
+
+**Otvorené** (návrhy recenzenta k pôvodnému textu, nezmenené, rozhodne autor)
+- Rámček: „Žiariaci plyn vyžaruje len niektoré farby“ platí pre riedky plyn. Plameň a rozžeravený prach dávajú pás aj čiary naraz, a práve o horení a prachu sú hypotézy v tejto kapitole. Návrh: „Žiariaci riedky plyn…“.
+- Rámček: veta o Haugeovom spektre takmer doslova opakuje text o pol strany vyššie. Návrh: skrátiť ju na „Ani Haugeho spektrum z roku 2007 nerozhodlo.“
+- Rámček opakuje čínske meranie guľového blesku z kap. 2. Je to vedomý spätný odkaz, dá sa skrátiť.
+- Kap. 2 píše „spektrometre“, rámček v kap. 37 „spektrografmi“. Zjednotiť?
+- Nadpis podkapitoly „Brown Mountain a Marfa: …“ sa v sadzbe delí („vysvet-liť“). Prejaví sa to len pri chýbajúcom písme Lato? Overiť u autora.
+- Nápad: sodík svieti aj v oranžových pouličných lampách, ktoré spektrometer našiel pri Marfe. Jedna veta by mohla tieto dve miesta prepojiť.
+
+## [2026-12-14] oprava | Písmo Lato pre kontrolu sadzby
+
+**Urobené**
+- Nainštalované písmo Lato 2.015 (`fonts-lato`). Má všetky slovenské znaky v reze normálnom, tučnom, kurzíve aj tučnej kurzíve. V PDF sú teraz vložené rezy Lato Regular, Bold, Italic, BoldItalic a Heavy.
+- S Lato má kniha 749 strán. Predchádzajúce kontroly s náhradným písmom dávali 705 strán, takže čísla strán v starších záznamoch neplatia.
+- Delenie nadpisu „Brown Mountain a Marfa: … vysvet-liť“ s Lato zmizlo, bola to chyba náhradného písma.
+- Schéma 37-05 prekreslená písmom Lato (predtým Carlito). Pásy sú posunuté doprava, aby sa nedotýkali dlhšieho nápisu. Obrázok je na tlačenej strane 527.
+- Jediné varovanie prekladu: chýba matematické písmo „Lete Sans Math“ (nastavené v `main.typ`). Kniha nemá nijaký vzorec, takže na sadzbu to nemá vplyv.
