@@ -1,36 +1,52 @@
 # Kap. 38 (Spiritisti) nanečisto: zoznam zmien
 
-Návrh je v `navrhy/ch38-nanecisto.typ` a na čítanie v `navrhy/ch38-nanecisto.pdf` (strany kapitoly z celej knihy, v tlači je to kapitola 39). Originál v `typst/kapitoly/ch38.typ` ostal nezmenený.
+Návrh je v `navrhy/ch38-nanecisto.typ`. Na čítanie je `navrhy/ch38-nanecisto.pdf` so stranami kapitoly z celej knihy (v tlači kapitola 39). PDF sa necommituje. Originál `typst/kapitoly/ch38.typ` ostal nezmenený.
 
-**Metóda:** prestavať, nie prepísať. Povolené boli len presuny viet, delenie odsekov, vypustenie vedľajšieho mena a spojovacia veta bez nového faktu.
+## Metóda: prestavať, nie prepísať
 
-**Strojová kontrola:** všetky citácie (`@…`) a všetky čísla sú v návrhu rovnaké ako v origináli. Citáty v úvodzovkách sú doslovné. Dĺžka je takmer rovnaká (7 383 → 7 404 slov zdrojového textu).
+- Povolené sú len presuny viet, delenie odsekov a spojovacia formulácia bez nového faktu. Nijaký nový fakt, číslo, citát ani výklad.
+- Výhrada ostáva, ale raz a na svojom mieste. Žiadne „vraj“, „podľa“ ani „mohli namietnuť“ nesmie zmiznúť ani sa posunúť tak, aby zmenilo istotu tvrdenia.
+- Každý odsek, ktorý vznikol rozdelením, dostane tú istú citáciu ako pôvodný odsek.
+- Kontroly:
+  - strojové porovnanie citácií, čísel, citátov a mien;
+  - nezávislý agent porovnal obe verzie a hľadal nové tvrdenia, posun istoty, stratené výhrady a zmenené väzby. Jeho prvá kontrola našla tri problémy (výklad biblického obratu, vypustené mená pri výhrade voči Houdinimu, odseky bez citácie) a niekoľko jemných posunov. Všetky sú opravené.
+
+## Výsledok strojovej kontroly
+
+- Citáty v úvodzovkách sú doslovne rovnaké.
+- Všetky čísla sú rovnaké.
+- Citácie ostali všetky. Pribudli len opakované citácie pri odsekoch, ktoré vznikli rozdelením (`@capron1850`, `@podmore1911`, `@crookes1874`, `@houdini1924`).
+- 39 odsekov výkladu → 59.
 
 ## Čo sa zmenilo
 
 | # | Miesto | Zmena |
 |---|---|---|
 | 1 | Úvod ôsmej časti | Jeden hustý odsek rozdelený na dva: čo sa v časti vracia / ktoré otázky budú znieť. |
-| 2 | Hydesville | Veta o veku dievčat presunutá k priznaniu z roku 1888, kde Kate hovorí, že začali „ako deti, príliš malé“. Predtým stála medzi susedom Bellom a „vypáleným krajom“. |
-| 3 | Rochester | Odsek rozdelený na dva. Najprv čo komisie robili a čo si z toho zapamätali zástancovia, potom stopa, ktorú zapísali (ticho pri oddelených sestrách a na skle), námietka zástancov a pointa „na kĺby nepomyslel nikto“. |
-| 4 | Buffalo | Petícia v Senáte má vlastný odsek, už nie je prilepená za pokus lekárov. |
-| 5 | Home | Jeden odsek rozdelený na tri: argument zástancov (nikdy neusvedčený) / pochybovači za jeho života (Browning, svedok z 1855, Podmorova výhrada) / podmienky, za ktorých pracoval. |
-| 6 | Katie King | Rozdelené na tri: škandál a pozvanie / scéna v kabinete / ako to vidia zástancovia a čo si všimne detektív. |
-| 7 | Sestry po rokoch | Doplnené „Najmladšiu Cathie poznal svet ako Kate.“ Kate sa v texte objavila bez vysvetlenia, totožnosť je z popisu obrázka 39.2 v tej istej kapitole. |
-| 8 | Peniaze okolo priznania | „Doložené sú len dve tvrdenia samotných sestier“ → „O peniazoch vieme len to, čo povedali samotné sestry“. Obsah je rovnaký. |
+| 2 | Hydesville → priznanie | Veta o veku dievčat presunutá k priznaniu z roku 1888, kde Kate hovorí, že začali „ako deti, príliš malé“. Predtým stála medzi susedom Bellom a „vypáleným krajom“. |
+| 3 | Rochester | Dva odseky: čo komisie robili a čo si zapamätali zástancovia / stopa, ktorú zapísali (ticho pri oddelených sestrách a na skle), námietka zástancov, čo komisie hľadali a pointa o kĺboch. |
+| 4 | Buffalo | Petícia v Senáte má vlastný odsek. |
+| 5 | Home | Tri odseky: argument zástancov / pochybovači za jeho života / podmienky, za ktorých pracoval. |
+| 6 | Katie King | Tri odseky: škandál a pozvanie / scéna v kabinete / zástancovia a detektív. |
+| 7 | Sestry po rokoch | Dva odseky (Maggie a Kane / Leah a rozkol sestier). Pri prvej zmienke o Kate je „(doma Cathie)“ podľa popisu obrázka v tej istej kapitole. |
+| 8 | Priznanie 1888 | List a vyhlásenie Kate / priznanie v _New York World_ v dvoch odsekoch. |
 | 9 | Palladinová | Cambridge 1895 a Kolumbijská univerzita 1910 v dvoch odsekoch. |
 | 10 | Doyle | Odsek o vojne a verejnom priznaní rozdelený na dva. |
-| 11 | List lady Jean | „Houdini mal proti listu dve výhrady. Prvá… Druhá…“, oprava rokov („takmer päťdesiat rokov“, v skutočnosti 35) presunutá do zátvorky. Powell má vlastný odsek. Doplnené vysvetlenie obratu „aj Saul je medzi prorokmi“ (biblický obrat o niekom, od koho by to nikto nečakal). |
-| 12 | Hlasovanie o Margery | Najprv výsledok („Margery neuspela, no Houdini ju neusvedčil“), potom podrobnosti. Mená Prince, Comstock, McDougall pri trojici, ktorá poprela Houdiniho odhalenie, nahradené „traja členovia výboru“, lebo Prince a McDougall sú menovaní o vetu vyššie. Meter v skrinke a Dudleyho odtlačky v samostatnom odseku. |
-| 13 | Rosabelle | Jeden dlhý odsek rozdelený na tri: odkaz pri seanse / odhalenie z knihy a kľúč / dohra a sté výročie. |
-| 14 | Prečo smútok verí | Rozdelené na dva: Lodge / Houdiniho vysvetlenie a výnimka pri Doylovi. |
-| 15 | Rochester | Doplnené „Podľa Maggie, ako sa hovorilo Margarette“. Margaretta je v úvodnej scéne, Maggie v texte, totožnosť je z popisu obrázka. |
+| 11 | List lady Jean | Výhrady ostali v pôvodnom znení, Powell má vlastný odsek. |
+| 12 | Hlasovanie o Margery | Najprv výsledok („Margery neuspela, no Houdini ju neusvedčil“), potom kto ako hlasoval. Meter v skrinke a Dudleyho odtlačky v samostatnom odseku. |
+| 13 | Margery a Houdini | Prvá seansa / skrinka a meter v dvoch odsekoch. |
+| 14 | Smrť Houdiniho | Smrť a pohreb / Doylova esej v dvoch odsekoch. |
+| 15 | Rosabelle | Tri odseky: odkaz pri seanse / odhalenie z knihy a kľúč / dohra a sté výročie. |
+| 16 | Prečo smútok verí | Dva odseky: Lodge / Houdiniho vysvetlenie a výnimka pri Doylovi. Záverečný odsek pred obrázkom rozdelený pred „Najlepšie kontroly sa nespoliehali…“. |
+| 17 | Rochester | „Podľa Maggie, ako sa hovorilo Margarette“. Margaretta je v úvodnej scéne, v texte potom Maggie. Totožnosť je z popisu obrázka. |
 
 ## Čo sa nezmenilo
 
-Úvodná scéna, karta skúšky, všetky rámčeky, obrázky, verdikt, most a záverečné rámčeky. Nijaká epizóda nebola vypustená.
+Úvodná scéna, karta skúšky, všetky rámčeky, obrázky, verdikt, most a záverečné rámčeky. Nijaká epizóda nebola vypustená. Dĺžka je rovnaká.
 
-## Na rozhodnutie autora
+## Na rozhodnutie autora (nezmenené, lebo by to už bol zásah do obsahu)
 
-- Doplnky 7, 11 (vysvetlenie biblického obratu) a 15 sú jediné vety, ktoré v origináli nie sú. Nenesú nový fakt, len vysvetľujú to, čo kapitola inde uvádza.
-- Kapitola ostáva dlhá (asi 5 000 slov výkladu). Ak by bola ešte ťažká, ďalším krokom by bolo vypustiť niektoré vedľajšie epizódy. To by už bolo rozhodnutie o obsahu, preto je to na autorovi.
+- „aj Saul je medzi prorokmi“: biblický obrat bez vysvetlenia. Čitateľ-laik sa pri ňom zarazí.
+- „Doložené sú len dve tvrdenia samotných sestier“: čitateľ nevie, čo sa nimi dokladá.
+- Oprava „takmer päťdesiat rokov, v skutočnosti tridsaťpäť“ odvádza pozornosť od hlavnej námietky (matka nevedela po anglicky).
+- Kapitola ostáva dlhá. Ak by bola ešte ťažká, ďalším krokom by bolo vypustiť vedľajšie epizódy, napríklad petíciu v Senáte, dinosaury na večeri kúzelníkov alebo pohreb Maggie.
