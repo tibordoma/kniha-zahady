@@ -89,7 +89,7 @@ Jediné, čo sa v Hessdalene naozaj zmeralo a nie je sporné, je podložie. V ro
 #figure(
   image("../obrazky/ch37/37-05-spektra.svg", width: 100%),
   placement: auto,
-  caption: [Súvislé a čiarové spektrum. Rozžeravené vlákno žiarovky vyžaruje všetky farby naraz, žiariaci vodík a pary sodíka len svoje čiary. Keď sa čiary neznámeho svetla zhodujú s čiarami známych prvkov, vieme, z čoho svetlo je. Polohy čiar zodpovedajú skutočnosti, ich jas je len naznačený. Schéma],
+  caption: [Súvislé a čiarové spektrum. Prerušované čiary ukazujú, že každá čiara skúmaného svetla leží na mieste niektorej čiary vodíka alebo sodíka, takže v ňom svietia tieto dva prvky. Spodný pás je vymyslený príklad. Sodík v skutočnosti vyžaruje dve čiary tesne vedľa seba. Polohy čiar zodpovedajú skutočnosti, jas čiar aj pásu je len naznačený. Schéma],
 ) <fig:spektra>
 
 #block(breakable: true)[#ako-to-funguje[

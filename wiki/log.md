@@ -31,3 +31,23 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 
 **Otvorené**
 - Pôvodne zamýšľaný obrázok 37-05 (spektrum): či ho nahradiť schémou súvislého a čiarového spektra k rámčeku *Ako to funguje?* v kap. 37. Rozhodne autor.
+
+## [2026-12-14] písanie | Kap. 37: schéma spektier (obr. 37-05)
+
+**Urobené**
+- Nová schéma `typst/obrazky/ch37/37-05-spektra.svg`: súvislé spektrum žiarovky a čiarové spektrá vodíka a sodíka. Spodný pás je vymyslený príklad skúmaného svetla. Schéma je vložená pred rámček *Ako to funguje?* v podkapitole o hypotézach a v rámčeku pribudol len odkaz „(obrázok~@fig:spektra)“. Iný text kapitoly sa nemenil.
+- Schému posúdil nezávislý recenzent (odborník na optickú spektroskopiu), ktorý sledoval aj prekrývanie. Polohy a farby čiar sú správne, vizuálne sa nič neprekrýva a obrázok nezdvojuje výklad inde v knihe (kap. 2 má len jednovetú zmienku o spektrometroch).
+- Podľa posudku opravené:
+  - riadok „Neznáme svetlo“ premenovaný na „Skúmané svetlo (vymyslený príklad)“, aby ho čitateľ nepovažoval za meranie z Hessdalenu;
+  - nadpis zmenený na „Spektrum prezradí, ktoré prvky svietia“;
+  - pri sodíku je jedna čiara, popis vysvetľuje, že v skutočnosti sú dve;
+  - fialové čiary zosvetlené, pás žiarovky menej stmavený;
+  - popis vysvetľuje prerušované spojnice.
+
+**Otvorené** (návrhy recenzenta k pôvodnému textu, nezmenené, rozhodne autor)
+- Rámček: „Žiariaci plyn vyžaruje len niektoré farby“ platí pre riedky plyn. Plameň a rozžeravený prach dávajú pás aj čiary naraz, a práve o horení a prachu sú hypotézy v tejto kapitole. Návrh: „Žiariaci riedky plyn…“.
+- Rámček: veta o Haugeovom spektre takmer doslova opakuje text o pol strany vyššie. Návrh: skrátiť ju na „Ani Haugeho spektrum z roku 2007 nerozhodlo.“
+- Rámček opakuje čínske meranie guľového blesku z kap. 2. Je to vedomý spätný odkaz, dá sa skrátiť.
+- Kap. 2 píše „spektrometre“, rámček v kap. 37 „spektrografmi“. Zjednotiť?
+- Nadpis podkapitoly „Brown Mountain a Marfa: …“ sa v sadzbe delí („vysvet-liť“). Prejaví sa to len pri chýbajúcom písme Lato? Overiť u autora.
+- Nápad: sodík svieti aj v oranžových pouličných lampách, ktoré spektrometer našiel pri Marfe. Jedna veta by mohla tieto dve miesta prepojiť.
