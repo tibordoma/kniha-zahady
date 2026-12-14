@@ -13,7 +13,11 @@ Len konvencie, ktoré autor výslovne určil. Ide o spisovnosť, nie o štýl, p
 ## Mená
 
 - Ruské, čínske a kórejské mená sa prepisujú podľa slovenských pravidiel (Ďatlov, nie Dyatlov). Mená z jazykov, ktoré píšu latinkou, ostávajú v pôvodnej podobe. Ustálený slovenský tvar má prednosť (Čachtická pani, Bermudský trojuholník, yeti). Zdroj: predhovor.
-- Ženské priezviská sa v texte prechyľujú (Elsie Wrightová, Frances Griffithsová, Elizabeth Loftusová, Lorraine Warrenová). *Toto pravidlo je zistené z textu a autor ho zatiaľ výslovne nepotvrdil, ani prípadné výnimky.*
+- **Prechyľovanie ženských priezvisk** (autor 2026-12-14 nechal na model, aby určil rozumnú prax podľa súčasného textu; text knihy sa kvôli tomu nemení):
+  - Ženské priezviská sa prechyľujú, aj cudzie: Elsie Wrightová, Frances Griffithsová, Elizabeth Loftusová, Lorraine Warrenová, Winona Ryderová, Charlotte Anne Moberlyová.
+  - Výnimka: obyvateľky Salemu z roku 1692 v kap. 26 ostávajú v pôvodnej podobe (Rebecca Nurse, Sarah Good, Mary Easty, Abigail Williams, Bridget Bishop, Ann Putnam, Elizabeth Johnson). V novom texte, ktorý ich spomína, sa tvar drží rovnaký ako v kap. 26.
+  - Neprechyľujú sa mená duchov a postáv, ktoré vystupujú pod týmto menom (Katie King), ani mená lodí (Mary Celeste).
+  - Pri novej osobe, ktorá sa do týchto skupín nehodí, sa priezvisko prechyľuje.
 
 ## Sadzba
 

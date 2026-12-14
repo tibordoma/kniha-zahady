@@ -44,4 +44,7 @@ Každé rozhodnutie má jeden riadok s dátumom a dôvodom. Model tento súbor �
 - 2026-12-14 · Fotografie z Wikimedie sa ukladajú s najviac 1000 px na šírku. Licencie overuje najprv model sám, autorovi pošle len tie, ktoré sa overiť nedajú. Keď sa obrázok nedá stiahnuť, napíše presný súbor alebo odkaz.
 - 2026-12-14 · Autorovi sa posielajú len zmenené súbory.
 - 2026-12-14 · Nezávislé kontroly agentmi sa robia len po veľkých častiach a na pokyn autora. Lint wiki tiež len na pokyn.
-- 2026-12-14 · Etalónom sú kap. 1 a 2. **Návrh modelu, čaká na potvrdenie autora.**
+- 2026-12-14 · Etalónom sú kap. 1 a 2. Autor potvrdil.
+- 2026-12-14 · Most k ďalšej kapitole ostáva tam, kde je: do kap. 28 pred verdiktom, od kap. 29 za ním. Rozhodol autor.
+- 2026-12-14 · Webová verzia: fotografie z Cottingley (kap. 1) ostávajú bez náhrady cez `podla-verzie`. Rozhodol autor.
+- 2026-12-14 · Prechyľovanie ženských priezvisk podľa doterajšej praxe knihy, pozri [[styl/jazyk]]. Text knihy sa kvôli tomu nemení. Autor nechal prax na model.
