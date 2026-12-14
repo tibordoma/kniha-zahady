@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.1": *
 #import "../styl.typ": *
 
 = Bludičky a svetlá z Hessdalenu: svetlo, ktoré sa dá zmerať

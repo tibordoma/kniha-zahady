@@ -1,5 +1,5 @@
-#import "@preview/bookly:5.1.1": *
-#import "@preview/bookly:5.1.1": minitoc as bookly-minitoc
+#import "@preview/bookly:5.3.1": *
+#import "@preview/bookly:5.3.1": minitoc as bookly-minitoc
 #import "@preview/hydra:0.6.3": hydra
 
 // Obsah kapitoly sa nesmie rozdeliť na dve strany.
@@ -626,4 +626,86 @@
 #let nastav-verziu(v) = verzia-knihy.update(sys.inputs.at("verzia", default: v))
 #let podla-verzie(osobna, web) = context {
   if verzia-knihy.get() == "web" { web } else { osobna }
+}
+
+// ---------------------------------------------------------------------
+// Nadpis kapitoly (banner s oválom) ako v téme modern z bookly 5.3.1,
+// s dvoma rozdielmi:
+// - ovál s názvom smie byť široký ako celý text. V bookly 5.3 je
+//   obmedzený na 80 % šírky, takže sa aj krátke názvy lámali na dva či
+//   tri riadky. Dlhé názvy zalamuje za dvojbodkou pravidlo v main.typ.
+// - text kapitoly sa posunie nižšie, len keď má názov viac ako dva
+//   riadky (inak by sa prekrýval s úvodnou scénou, napr. v kap. 10).
+//   Dvojriadkové názvy sa do bannera zmestia ako v bookly 5.1.
+// Kód vychádza z bookly/src/themes/modern.typ (5.3.1, licencia MIT).
+// Pri ďalšej aktualizácii bookly ho treba porovnať s novou témou.
+// Používa sa ako `#show: nadpis-kapitoly` v main.typ hneď za bookly.
+// ---------------------------------------------------------------------
+#let nadpis-kapitoly(body) = {
+  show heading.where(level: 1): it => context {
+    // Kapitola na pravej strane (v bookly to robí headings-on-odd-page,
+    // ktoré by sa týmto pravidlom obišlo)
+    if states.open-right-chapter.get() {
+      set page(header: none, footer: none)
+      pagebreak(to: "odd")
+    } else {
+      pagebreak(weak: true)
+    }
+    reset-counters
+
+    let colors = states.colors.get()
+    let type-chapter = if states.isappendix.get() {states.localization.get().appendix} else {states.localization.get().chapter}
+    let right-margin = marginalia.get-right()
+    let dxc = -right-margin.far
+
+    let pill-outset = 0.9em
+    let pill-max-width = 100%
+    let pill-h1 = measure(text(size: 1.5em)[#it.body]).height
+    let pill-h2 = measure(text(size: 1.5em)[Ag \ Ag]).height
+    let chapter-pill = box(outset: pill-outset, radius: pill-h1 / 2 + pill-outset, stroke: none, fill: colors.primary)[
+      #set par(justify: false)
+      #set align(right)
+      #text(size: 1.5em, fill: white)[#it.body]
+    ]
+    let placed-pill(dy) = place(top + right, dy: dy)[
+      #show: show-if(states.tufte.get(), it => {
+        show: wideblock.with(side: "both")
+        it
+      })
+      #block(width: pill-max-width, align(right, chapter-pill))
+    ]
+    // Miesto navyše len pre tretí a ďalší riadok názvu
+    // (blok bez vlastných medzier, inak by posunul text pod nadpisom nižšie)
+    let pill-extra = block(above: 0pt, below: 0pt, layout(size => {
+      let h = measure(block(width: pill-max-width * size.width, align(right, chapter-pill))).height
+      v(calc.max(0pt, h - pill-h2))
+    }))
+
+    if it.numbering != none {
+      place(top, dx: dxc, dy: -11%)[
+        #show: wideblock.with(side: "both")
+        #rect(fill: gradient.linear(colors.primary, colors.primary.transparentize(65%), dir: ltr), width: 114%, height: 35%)
+      ]
+      place(top, dy: 10%)[
+        #show: show-if(states.tufte.get(), it => {
+          show: wideblock.with(side: "both")
+          it
+        })
+        #text(size: 2.5em, fill: white)[#type-chapter #counter(heading).display(states.num-heading.get())]
+      ]
+      placed-pill(24% - pill-h1 / 2)
+      v(15em)
+      pill-extra
+    } else {
+      place(top, dx: dxc, dy: -11%)[
+        #show: wideblock.with(side: "both")
+        #rect(fill: gradient.linear(colors.primary, colors.primary.transparentize(65%), dir: ltr), width: 114%, height: 10%)
+      ]
+      placed-pill(-1% - pill-h1 / 2)
+      // Nečíslované nadpisy (Obsah, Literatúra, zoznamy) sú jednoriadkové,
+      // miesto navyše nepotrebujú (inak by sa obsah posunul nižšie).
+      v(3em)
+    }
+  }
+  body
 }

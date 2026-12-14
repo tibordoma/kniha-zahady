@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.1": *
 #import "../styl.typ": *
 
 = Dinosaury vedľa ľudí? Paluxy, Acámbaro, kamene z Icy a Zillmer

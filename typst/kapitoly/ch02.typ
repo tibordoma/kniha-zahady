@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.1": *
 #import "../styl.typ": *
 
 = Keď mali pravdu svedkovia: kamene z neba, obrie vlny a guľové blesky

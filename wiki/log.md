@@ -60,3 +60,22 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 - Delenie nadpisu „Brown Mountain a Marfa: … vysvet-liť“ s Lato zmizlo, bola to chyba náhradného písma.
 - Schéma 37-05 prekreslená písmom Lato (predtým Carlito). Pásy sú posunuté doprava, aby sa nedotýkali dlhšieho nápisu. Obrázok je na tlačenej strane 527.
 - Jediné varovanie prekladu: chýba matematické písmo „Lete Sans Math“ (nastavené v `main.typ`). Kniha nemá nijaký vzorec, takže na sadzbu to nemá vplyv.
+
+## [2026-12-14] oprava | Aktualizácia bookly 5.1.1 → 5.3.1
+
+**Urobené**
+- Všetky importy (`main.typ`, `styl.typ`, 49 súborov v `kapitoly/`) prepnuté na `@preview/bookly:5.3.1`, najnovšiu verziu v Typst Universe.
+- Zmeny šablóny, ktoré si vyžiadali zásah:
+  - **Jazyk:** bookly 5.3 pozná len en, de, fr, es, it, pt, zh a pri inom jazyku nastaví text na angličtinu. Celá kniha by sa delila podľa anglických pravidiel („Nor-mandii“). Oprava: `#set text(lang: "sk")` v `main.typ` hneď za šablónou.
+  - **Nadpis kapitoly:** bookly 5.3 obmedzuje ovál s názvom na 80 % šírky, takže sa aj krátke názvy lámali na 2 – 3 riadky (napr. „…Sherlocka / Holmesa“, „Mokele- / -mbembe“). Oprava: vlastné pravidlo `nadpis-kapitoly` v `styl.typ`, prevzaté z témy modern 5.3.1, s oválom na celú šírku. Text sa pod nadpisom posunie nižšie, len keď má názov viac ako dva riadky.
+  - Pravidlo musí samo otvárať kapitolu na pravej strane, lebo obchádza `headings-on-odd-page` z bookly.
+- Kontrola: všetkých 748 strán porovnaných obrazovo so zostavením na 5.1.1 (písmo Lato) a text porovnaný cez `pdftotext`. Počet strán aj všetky zlomy riadkov a strán sú zhodné. Líši sa len toto:
+  - **Kap. 10:** trojriadkový názov sa v 5.1.1 prekrýval s úvodnou scénou („Arnolda“ zasahovalo do textu). Teraz je text nižšie a prekrytie zmizlo.
+  - Dvojriadkové ovály (kap. 8, 19, 21) majú o niečo menej zaoblené konce (tvar podľa 5.3.1).
+  - Číslo strany na párnych stranách už nie je odsadené ako začiatok odseku, sedí na okraji textu (oprava v bookly).
+  - Titulná strana je sadzená trochu inak (zmena v bookly).
+
+**Otvorené**
+- Kód nadpisu kapitoly v `styl.typ` je kópia z témy bookly. Pri ďalšej aktualizácii bookly ho treba porovnať s novou témou.
+- Ručný zlom na nepárnu stranu pred Obsahom a úprava vzorcov v texte (`main.typ`) sú v bookly 5.3 už vyriešené priamo v šablóne. V `main.typ` ostávajú, neškodia. Odstrániť ich možno pri najbližšom upratovaní.
+- Varovanie „unknown font family: lete sans math“ ostáva (kniha nemá vzorce).

@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.1": *
 #import "../styl.typ": *
 
 = Keď z neba padajú vtáky: Beebe, Jatinga a Hitchcockove _Vtáky_
