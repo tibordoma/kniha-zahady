@@ -110,3 +110,14 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 
 **Otvorené**
 - Úpravy kapitol, poradie podľa závažnosti: 41, 40, 39, 42, 39b, 30, 38, 37. Ku každej najprv plán na schválenie, po prvých úpravách zápis do `styl/drift.md` a opakované meranie.
+
+## [2026-12-14] písanie | Kap. 38 nanečisto (prestavba bez nových faktov)
+
+**Urobené**
+- Autor rozhodol: upravovať len kap. 38 a ďalšie (39, 39b, 40, 41, 42), predošlé kapitoly nechať tak.
+- Metóda: prestavať, nie prepísať. Len presuny, delenie odsekov a spojovacie formulácie, žiadne nové fakty ani výklady. Výhrada ostáva, ale raz a na svojom mieste. Kontroly: strojová (citácie, čísla, citáty, mená) a nezávislá kontrola vernosti agentom (dvakrát).
+- Návrh: `navrhy/ch38-nanecisto.typ`, zoznam zmien `navrhy/ch38-zmeny.md`. Originál nezmenený. Prvá kontrola vernosti našla 3 problémy a jemné posuny, všetky sú opravené. Druhá kontrola je čistá.
+
+**Otvorené**
+- Autor číta návrh. Podľa jeho dojmu sa rozhodne, či metóda stačí, alebo treba aj krátenie epizód (na rozhodnutie autora).
+- Tri miesta, ktoré by si žiadali zásah do obsahu, sú v `ch38-zmeny.md` (Saul, „dve tvrdenia“, oprava rokov).
