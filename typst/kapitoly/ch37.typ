@@ -86,8 +86,14 @@ Po roku 2000 pribudlo niekoľko vedeckých hypotéz (obrázok~@fig:hypotezy). Bj
 
 Jediné, čo sa v Hessdalene naozaj zmeralo a nie je sporné, je podložie. V roku 2024 zmapovali geofyzici vodivosť hornín pozdĺž asi sto kilometrov profilov. Zistili, že staré bane, sulfidické rudy a podzemná voda tvoria okolo hlbinnej horniny vodivý prstenec @vargemezis2024. Či má so svetlami niečo spoločné, je zatiaľ len hypotéza (obrázok~@fig:hypotezy).
 
+#figure(
+  image("../obrazky/ch37/37-05-spektra.svg", width: 100%),
+  placement: auto,
+  caption: [Súvislé a čiarové spektrum. Rozžeravené vlákno žiarovky vyžaruje všetky farby naraz, žiariaci vodík a pary sodíka len svoje čiary. Keď sa čiary neznámeho svetla zhodujú s čiarami známych prvkov, vieme, z čoho svetlo je. Polohy čiar zodpovedajú skutočnosti, ich jas je len naznačený. Schéma],
+) <fig:spektra>
+
 #block(breakable: true)[#ako-to-funguje[
-  Keď svetlo prejde mriežkou s tisíckami rovnobežných rýh, rozloží sa na farby ako v dúhe. Rozžeravená pevná látka, napríklad vlákno žiarovky, vyžaruje všetky farby naraz a jej spektrum je súvislý pás. Žiariaci plyn vyžaruje len niektoré farby a v spektre sa objavia tenké čiary. Každý prvok má svoje vlastné čiary, a tak sa podľa nich dá zistiť, z čoho svetlo je. Preto by spektrum svetla z Hessdalenu rozhodlo o mnohom. Doteraz to však vyzerá tak, že kým sa svetlo podarí zachytiť, je príliš slabé alebo príliš ďaleko na spektrum, ktoré by jednoznačne ukázalo, z čoho je. Haugeho spektrum z roku 2007 síce ukazovalo na horenie, sám Hauge však nevedel povedať, odkiaľ svetlo berie palivo. Ako veľmi spektrum pomáha, ukázal čínsky tím, o ktorom bola reč v druhej kapitole. V júli 2012 náhodou zachytil dvoma spektrografmi na náhornej plošine guľový blesk, ktorý vznikol po údere blesku do zeme. V jeho spektre boli čiary kremíka, železa a vápnika, teda prvkov z pôdy @cen2014. Bolo to prvé zmerané spektrum prirodzeného guľového blesku.
+  Keď svetlo prejde mriežkou s tisíckami rovnobežných rýh, rozloží sa na farby ako v dúhe. Rozžeravená pevná látka, napríklad vlákno žiarovky, vyžaruje všetky farby naraz a jej spektrum je súvislý pás. Žiariaci plyn vyžaruje len niektoré farby a v spektre sa objavia tenké čiary. Každý prvok má svoje vlastné čiary, a tak sa podľa nich dá zistiť, z čoho svetlo je (obrázok~@fig:spektra). Preto by spektrum svetla z Hessdalenu rozhodlo o mnohom. Doteraz to však vyzerá tak, že kým sa svetlo podarí zachytiť, je príliš slabé alebo príliš ďaleko na spektrum, ktoré by jednoznačne ukázalo, z čoho je. Haugeho spektrum z roku 2007 síce ukazovalo na horenie, sám Hauge však nevedel povedať, odkiaľ svetlo berie palivo. Ako veľmi spektrum pomáha, ukázal čínsky tím, o ktorom bola reč v druhej kapitole. V júli 2012 náhodou zachytil dvoma spektrografmi na náhornej plošine guľový blesk, ktorý vznikol po údere blesku do zeme. V jeho spektre boli čiary kremíka, železa a vápnika, teda prvkov z pôdy @cen2014. Bolo to prvé zmerané spektrum prirodzeného guľového blesku.
 ]]
 
 == Brown Mountain a Marfa: svetlá, ktoré sa z väčšej časti podarilo vysvetliť

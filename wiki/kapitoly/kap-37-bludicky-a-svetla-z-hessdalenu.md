@@ -40,7 +40,7 @@ na-cestach, spis-udalosti, zhrnutie
 
 ## Obrázky
 
-6 obrázkov, tabuľka so zdrojmi a licenciami: [[obrazky/ch37]]
+7 obrázkov, tabuľka so zdrojmi a licenciami: [[obrazky/ch37]]
 
 ## Pramene
 
