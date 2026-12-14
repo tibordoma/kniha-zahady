@@ -18,7 +18,7 @@ Etalónom sú kapitoly 1 (Víly z Cottingley) a 2 (Keď mali pravdu svedkovia), 
 4. Pred písaním čítať celý etalón, `styl/hlas.md`, `styl/jazyk.md` a stránky pojmov a osôb, ktoré kapitola použije.
 5. Kapitolu písať z wiki. Pri každom pojme a osobe skontrolovať, či už nie sú vysvetlené inde.
 6. Až nad hotovým konceptom ho prejsť proti `styl/drift.md` a `styl/jazyk.md`.
-7. Preložiť knihu (`typst compile typst/main.typ`), skontrolovať sadzbu a poslať autorovi len zmenené súbory.
+7. Preložiť knihu (`typst compile typst/main.typ`), skontrolovať sadzbu a poslať autorovi len zmenené súbory. Sadzba sa kontroluje len s písmom Lato so slovenskými znakmi (`apt-get install fonts-lato`). S náhradným písmom vychádzajú iné zlomy aj počet strán.
 8. Aktualizovať stránku kapitoly (stav, verdikt, mosty), nové osoby, pojmy a `index.md` a zapísať riadok do `log.md`.
 
 Lint (rozpory medzi wiki a textom, dvakrát vysvetlené pojmy, mosty, čísla kapitol, jazyk) robiť len na pokyn autora. Výsledkom je zoznam nálezov, opravy prídu až po schválení.

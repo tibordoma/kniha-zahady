@@ -51,3 +51,12 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 - Kap. 2 píše „spektrometre“, rámček v kap. 37 „spektrografmi“. Zjednotiť?
 - Nadpis podkapitoly „Brown Mountain a Marfa: …“ sa v sadzbe delí („vysvet-liť“). Prejaví sa to len pri chýbajúcom písme Lato? Overiť u autora.
 - Nápad: sodík svieti aj v oranžových pouličných lampách, ktoré spektrometer našiel pri Marfe. Jedna veta by mohla tieto dve miesta prepojiť.
+
+## [2026-12-14] oprava | Písmo Lato pre kontrolu sadzby
+
+**Urobené**
+- Nainštalované písmo Lato 2.015 (`fonts-lato`). Má všetky slovenské znaky v reze normálnom, tučnom, kurzíve aj tučnej kurzíve. V PDF sú teraz vložené rezy Lato Regular, Bold, Italic, BoldItalic a Heavy.
+- S Lato má kniha 749 strán. Predchádzajúce kontroly s náhradným písmom dávali 705 strán, takže čísla strán v starších záznamoch neplatia.
+- Delenie nadpisu „Brown Mountain a Marfa: … vysvet-liť“ s Lato zmizlo, bola to chyba náhradného písma.
+- Schéma 37-05 prekreslená písmom Lato (predtým Carlito). Pásy sú posunuté doprava, aby sa nedotýkali dlhšieho nápisu. Obrázok je na tlačenej strane 527.
+- Jediné varovanie prekladu: chýba matematické písmo „Lete Sans Math“ (nastavené v `main.typ`). Kniha nemá nijaký vzorec, takže na sadzbu to nemá vplyv.
