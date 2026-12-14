@@ -164,6 +164,10 @@ Pojem sa vysvetľuje raz, inde je len spätný odkaz. Stránka uvádza, kde je p
 - [[pojmy/infrazvuk]]: Infrazvuk.
 - [[pojmy/mimoriadne-tvrdenia]]: Mimoriadne tvrdenia vyžadujú mimoriadne dôkazy.
 
+## Analýzy
+
+- [[analyzy/citatelnost-2026-12-14]]: meranie čitateľnosti všetkých kapitol (dĺžky odsekov, kľukaté odseky, nadväznosť), podnet: ťažko čitateľná kap. 38.
+
 ## Miesta
 
 - [[miesta/README]]: zatiaľ prázdne, je tu len formát stránky.

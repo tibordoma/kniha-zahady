@@ -79,3 +79,14 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 - Kód nadpisu kapitoly v `styl.typ` je kópia z témy bookly. Pri ďalšej aktualizácii bookly ho treba porovnať s novou témou.
 - Ručný zlom na nepárnu stranu pred Obsahom a úprava vzorcov v texte (`main.typ`) sú v bookly 5.3 už vyriešené priamo v šablóne. V `main.typ` ostávajú, neškodia. Odstrániť ich možno pri najbližšom upratovaní.
 - Varovanie „unknown font family: lete sans math“ ostáva (kniha nemá vzorce).
+
+## [2026-12-14] kontrola | Čitateľnosť kapitol – kroky 1 a 2
+
+**Urobené**
+- Na podnet autora (kap. 38 sa číta ťažko, podobne aj 37 a 36) som zmeral všetky kapitoly. Výsledky sú v [[analyzy/citatelnost-2026-12-14]], skripty v `nastroje/citatelnost/`.
+- Kap. 35 – 42 majú výrazne dlhšie odseky, viac kľukatých odsekov (myšlienka sa otočí 3× a viac) a kap. 38, 39b a 40 sú takmer dvojnásobne dlhé s veľkým obsadením.
+- Skoky medzi odsekmi ani preťaženie faktami meranie nepotvrdilo.
+
+**Otvorené**
+- Krok 3 (slepé párové čítanie agentmi) a krok 4 (autorova slepá kontrola) čakajú na rozhodnutie autora.
+- Úpravy kapitol až po potvrdení. Typické prípady potom zapísať do `styl/drift.md`.
