@@ -101,3 +101,12 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 **Otvorené**
 - Krok 4: čaká sa na kód z autorovho slepého testu (`analyzy/slepy-test-citatelnosti.html`).
 - Úpravy kapitol až po schválení prístupu autorom.
+
+## [2026-12-14] kontrola | Čitateľnosť – krok 4 (autorov slepý test) a záver
+
+**Urobené**
+- Autor v slepom teste ani raz neuprednostnil úsek z konca knihy pred dobrou kapitolou: 3 jasné voľby pre kap. 14, 14 a 1, inak remízy. Je to v súlade s krokmi 1 – 3. Záver je v [[analyzy/citatelnost-2026-12-14]].
+- Záver: problém je v stavbe odsekov a kapitol (spory ako prestrelka, veľa mien, výhrady v toku, chýbajúce prechody, dĺžka kap. 38, 39b, 40), nie vo vetách.
+
+**Otvorené**
+- Úpravy kapitol, poradie podľa závažnosti: 41, 40, 39, 42, 39b, 30, 38, 37. Ku každej najprv plán na schválenie, po prvých úpravách zápis do `styl/drift.md` a opakované meranie.

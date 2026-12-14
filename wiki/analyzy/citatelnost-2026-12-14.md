@@ -66,3 +66,34 @@ Merania sú len náhradné ukazovatele (počítanie spojok je hrubé). Či sa ne
 - Úvodná scéna bola zo vstupu odstránená. Sťažnosti, že osoby nie sú predstavené (Foxovci v kap. 38, Dei Gratia v kap. 36, sedliaci v kap. 2), sú preto čiastočne umelé. Týkali sa však aj kontrolnej kap. 2.
 - V dvoch úsekoch z kap. 30 ostali odkazy na strany v hranatých zátvorkách. V tlači sú tam tiež, ako číslo prameňa so stranou, ale v ostatných úsekoch boli odkazy odstránené úplne.
 - Čitatelia sú jazykové modely, nie ľudia. Ich zhoda s autorovým dojmom je však vysoká.
+
+## Krok 4: autorov slepý test (2026-12-14)
+
+Autor dostal 8 dvojíc krátkych úsekov (asi 180 slov) bez označenia kapitol (`slepy-test-citatelnosti.html`, kľúč v `slepy-test-citatelnosti-kluc.json`). Odpoveď: `1A 2= 3B 4= 5= 6= 7= 8A`.
+
+| Dvojica | A | B | Autor | Agenti (dlhšie úseky z tej istej podkapitoly) |
+|---|---|---|---|---|
+| 1 | 14 | 38 | 14 | 14 jasne lepšia |
+| 2 | 36 | 26 | rovnako | 36 mierne lepšia |
+| 3 | 41 | 14 | 14 | 14 jasne lepšia |
+| 4 | 2 | 40 | rovnako | 2 jasne lepšia |
+| 5 | 30 | 2 | rovnako | 2 jasne lepšia |
+| 6 | 37 | 6 | rovnako | obe slabšie |
+| 7 | 35 | 17 | rovnako | 17 lepšia |
+| 8 | 1 | 39b | 1 | vyrovnané |
+
+**Výsledok:**
+- Autor ani raz neuprednostnil úsek z konca knihy pred dobrou kapitolou. Všetky tri jeho jasné voľby padli na dobré kapitoly, zvyšok sú remízy.
+- Krátke úseky boli väčšinou pokojne rozprávané fakty. Problémy, pri ktorých sa čitatelia strácali, sa ťahajú cez dva až štyri odseky a do krátkeho výrezu sa nezmestia.
+- Pri ôsmich dvojiciach to nie je štatisticky silné, ale nič neprotirečí krokom 1 – 3.
+
+## Záver analýzy
+
+Autorov dojem sa potvrdil a nie je to (hlavne) únava z čítania. Text je na úrovni viet v poriadku. Ťažkosť sa hromadí na úrovni niekoľkých odsekov a celej kapitoly. Najviac sa to týka kap. 41, 40, 39, 42, 39b a 30, menej kap. 38 a 37. Príčiny:
+- spory strán rozprávané ako prestrelka v jednom odseku,
+- veľa mien,
+- výhrady a pripisovanie vložené do toku,
+- chýbajúce prechody,
+- pri kap. 38, 39b a 40 aj takmer dvojnásobná dĺžka.
+
+Úpravy majú meniť stavbu, nie vety. Pozri plán úprav v [[log]].
