@@ -90,3 +90,14 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 **Otvorené**
 - Krok 3 (slepé párové čítanie agentmi) a krok 4 (autorova slepá kontrola) čakajú na rozhodnutie autora.
 - Úpravy kapitol až po potvrdení. Typické prípady potom zapísať do `styl/drift.md`.
+
+## [2026-12-14] kontrola | Čitateľnosť – krok 3 (slepé čítanie)
+
+**Urobené**
+- 99 slepých párových porovnaní (5 čitateľov) a anotácia odsekov kap. 38, 37, 36 a kontrolných 14 a 2 (2 čitatelia). Výsledky sú v [[analyzy/citatelnost-2026-12-14]].
+- Najťažšie sa čítajú kap. 41, 40, 30, 39, 42 a 39b, kap. 38 a 37 sú pod dobrými kapitolami, kap. 36 je v poriadku.
+- Hlavný vzorec: spor strán rozprávaný ako prestrelka v jednom odseku (veľa mien, výhrady, pripisovanie, chýbajúci prechod).
+
+**Otvorené**
+- Krok 4: čaká sa na kód z autorovho slepého testu (`analyzy/slepy-test-citatelnosti.html`).
+- Úpravy kapitol až po schválení prístupu autorom.

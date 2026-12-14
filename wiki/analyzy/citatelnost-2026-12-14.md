@@ -20,8 +20,49 @@ Mierne pribúda aj dĺžka viet (16 – 17 slov oproti 14 – 15) a pripisovanie
 - **Skoky medzi odsekmi.** Podľa vektorov významu nadväzujú odseky v kap. 36 – 42 rovnako dobre alebo lepšie ako v dobrých kapitolách. Téma medzi odsekmi neskáče.
 - **Preťaženie faktami vo vete** (čísla, roky, mená na vetu) ani **skoky v čase.** V tom sú najvyššie kap. 21 – 31, nie záver knihy.
 
-## Výklad (pracovný, potvrdí ho až krok 3)
+## Výklad z krokov 1 a 2 (pracovný)
 
 Skoky, ktoré autor cíti, sú pravdepodobne **vnútri odsekov**: jeden odsek nesie tvrdenie, protitvrdenie, výhradu k nemu a ešte odbočku. Príklad z kap. 38, podkapitola o Rochestri: komisie nič nenašli → ale zapísali vetu o oddelených sestrách → zástancovia však mohli namietnuť… → komisie hľadali prístroj, lekár počúval pľúca → na kĺby nepomyslel nikto. K tomu odseky, ktoré na konci odbočia (petícia v Senáte za pokusom lekárov z Buffala), a výhrady vložené do toku („Podmore k tomu poctivo dodal…“, „Pri Doylovi to celkom nesedí…“). Je možné, že ide o vedľajší účinok dôkladných kontrol férovosti: každé tvrdenie dostalo protiváhu priamo vo vete.
 
 Merania sú len náhradné ukazovatele (počítanie spojok je hrubé). Či sa nemýlia, rozhodne slepé čítanie (krok 3) a autorova slepá kontrola (krok 4).
+
+## Krok 3: slepé čítanie (2026-12-14)
+
+**Metóda:**
+- **Párové porovnania:** päť nezávislých čitateľov (agenti v úlohe vzdelaného laika) porovnalo spolu 99 dvojíc úsekov. Išlo o 40 úsekov z 20 kapitol, dva z vnútra každej kapitoly, s dĺžkou 200 – 650 slov, bez názvov a čísel kapitol.
+- **Anotácia odsekov:** dvaja ďalší čitatelia hodnotili odsek po odseku celé kap. 38 a 14 a celé kap. 37, 36 a 2. Kapitoly dostali bez názvov a v zamiešanom poradí.
+- **Zaslepenie:** čitatelia nevedeli, ktoré kapitoly autor považuje za dobré či ťažké.
+- **Poradie:** z porovnaní sa vypočítalo poradie Bradley–Terry s 80 % bootstrapovým intervalom.
+- Skripty `useky.py`, `vyhodnot3.py`, `graf3.py` sú v `nastroje/citatelnost/`.
+
+![poradie](citatelnost-2026-12-14-poradie.png)
+
+**Výsledok:**
+- Najťažšie sa čítajú **kap. 41, 40, 30, 39, 42 a 39b**. Intervaly kap. 41, 40, 30 a 39 sú celé v zápornom pásme.
+- **Kap. 38** vychádza v porovnaniach priemerne, v anotácii horšie ako kap. 14. Plynulosť odsekov je 4,0 oproti 4,47.
+- **Kap. 37** je pod kap. 2 (3,72 oproti 4,23). **Kap. 36** sa číta dobre (3,91), čo sedí s autorovým „ešte ako tak“.
+- Dobré kapitoly 14, 2 a 1 sú na vrchu poradia. Kap. 6 je v strede, ale jej úseky boli krátke (200 – 270 slov), takže výsledok je menej istý.
+
+**Prečo čitatelia strácali niť** (dôvody pri jasne horšom úseku, spolu):
+
+| Dôvod | Počet |
+|---|---|
+| veľa mien | 36 |
+| chýba prechod (napr. pokus či tvrdenie, ktoré text predpokladá, ale nepovedal) | 29 |
+| výhrady a pripisovanie („podľa“, „vraj“, „X dodal“) | 27 |
+| myšlienka sa otáča | 24 |
+| dlhé odseky alebo vety | 22 |
+
+**Typický vzorec v kap. 37 – 42:** spor dvoch strán sa rozpráva ako prestrelka v jednom odseku. Čitateľ musí sledovať, kto čo tvrdil, kto namietal a kto to neskôr opravil. Príklady:
+- Leone a Teodorani v kap. 37,
+- Coleman a Goldneyová v kap. 39,
+- verzie zápisov Moberlyovej a Jourdainovej v kap. 41,
+- Wanda, historik a obhajca v kap. 40,
+- Price a Kress v kap. 42.
+
+Čitatelia pritom kapitoly chválili za scény a pointy (Faradayova ručička, palec v pančuche, telegram „Nemôžem prísť“, listy Briggsovcov). Problém nie je v obsahu, ale v tom, ako husto sa doň vkladajú protiváhy.
+
+**Výhrady k metóde:**
+- Úvodná scéna bola zo vstupu odstránená. Sťažnosti, že osoby nie sú predstavené (Foxovci v kap. 38, Dei Gratia v kap. 36, sedliaci v kap. 2), sú preto čiastočne umelé. Týkali sa však aj kontrolnej kap. 2.
+- V dvoch úsekoch z kap. 30 ostali odkazy na strany v hranatých zátvorkách. V tlači sú tam tiež, ako číslo prameňa so stranou, ale v ostatných úsekoch boli odkazy odstránené úplne.
+- Čitatelia sú jazykové modely, nie ľudia. Ich zhoda s autorovým dojmom je však vysoká.
