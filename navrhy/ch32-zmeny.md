@@ -52,5 +52,14 @@ Nezávislý agent porovnal obe verzie. Bez pridanej citácie sú znak po znaku z
 
 ## Pri nahradení (2026-12-15)
 
-- **_Marine Sulphur Queen_: nezmenené, na rozhodnutie autora.** Text aj mapa kapitoly kladú stratu lode do Mexického zálivu, popis fotografie uvádza trosky vo Floridskom prielive pri Key West. Anglická Wikipédia píše, že loď sa podľa pátračov „pravdepodobne potopila“ vo Floridskom prielive. Posledná hlásená poloha zo 4. 2. 1963 pritom mohla byť ešte v Mexickom zálive a trosky mohol zaniesť prúd. Rozhodnúť by sa dalo len podľa správy pobrežnej stráže.
+- **_Marine Sulphur Queen_ (opravené po rešerši na pokyn autora):**
+  - Predtým: „A vieme aj to, že sa stratila v Mexickom zálive, nie v trojuholníku.“
+  - Teraz: „A vieme aj to, že sa nestratila v trojuholníku. Naposledy hlásila polohu v Mexickom zálive západne od Florida Keys a podľa pobrežnej stráže sa potopila zrejme na ceste do Floridského prielivu alebo v jeho blízkosti, teda tiež mimo trojuholníka @uscg1964msq.“
+  - Pramene:
+    - posledná odhadovaná poloha 4. 2. 1963 o 1.25 bola 25°45′ s. š., 86° z. d. (USCG, podľa prepisu na usdeadlyevents.com aj thecoldfile.com), teda v Mexickom zálive asi 200 námorných míľ západne od Florida Keys; Singer (1998) uvádza asi 270 míľ od Key West;
+    - záchrannú vestu a kužeľ hmlovej trúby vylovilo 20. 2. 1963 plavidlo námorníctva asi 12 míľ juhozápadne od Key West;
+    - Commandant's Action zo 17. 3. 1964: „the vessel apparently was lost on 4 February 1963 on its approach to, or in the vicinity of, the Straits of Florida“.
+  - Obe miesta ležia západne od Miami, teda mimo trojuholníka Miami – Bermudy – San Juan, ako ho kapitola vymedzuje.
+  - Mapa kapitoly kladie bodku na poslednú hlásenú polohu v Mexickom zálive, čo zodpovedá prameňu. Nemenil som ju.
+  - Výhrada: samotnú správu pobrežnej stráže sa nepodarilo stiahnuť (archív web.archive.org bol nedostupný). Jej znenie som overil v dvoch nezávislých prepisoch, čo je uvedené aj v záznamovi `uscg1964msq` v `literatura.bib`.
 - Ostatné body (míle, Mariner, zoznam zlyhaní) nie sú chyby, chýbajúce citácie ostávajú ako v origináli.

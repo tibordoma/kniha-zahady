@@ -263,3 +263,10 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 - Kap. 32: kde sa stratila _Marine Sulphur Queen_ (Mexický záliv podľa textu a mapy, Floridský prieliv podľa pátračov).
 - Kap. 34: Hunter bez citácie, „psy a mačky ostali zdravé“, obleky „zo zvyku“.
 - Chýbajúce citácie z originálov sú v `navrhy/ch30-zmeny.md` až `ch42-zmeny.md`.
+
+## [2026-12-15] písanie | Kap. 32: _Marine Sulphur Queen_ po rešerši
+
+**Urobené**
+- Na pokyn autora hlbšia rešerš. Posledná poloha lode bola v Mexickom zálive (25°45′ s. š., 86° z. d.), trosky sa našli 12 míľ juhozápadne od Key West. Pobrežná stráž uzavrela, že sa loď stratila zrejme na ceste do Floridského prielivu alebo v jeho blízkosti.
+- Veta v kapitole opravená podľa toho, s novou citáciou `@uscg1964msq`. Znenie správy je overené v dvoch prepisoch, originál sa stiahnuť nepodarilo.
+- Kap. 34: zvyšné body bez prameňa nechávame podľa autora tak.
