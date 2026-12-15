@@ -52,5 +52,5 @@ Nezávislý agent porovnal obe verzie. Bez pridanej citácie sú znak po znaku z
 
 ## Pri nahradení (2026-12-15)
 
-- **_Marine Sulphur Queen_: nezmenené, na rozhodnutie autora.** Text aj mapa kapitoly kladú stratu lode do Mexického zálivu, popis fotografie uvádza trosky vo Floridskom prieliv pri Key West. Anglická Wikipédia píše, že loď sa podľa pátračov „pravdepodobne potopila“ vo Floridskom prielive. Posledná hlásená poloha zo 4. 2. 1963 pritom mohla byť ešte v Mexickom zálive a trosky mohol zaniesť prúd. Rozhodnúť by sa dalo len podľa správy pobrežnej stráže.
+- **_Marine Sulphur Queen_: nezmenené, na rozhodnutie autora.** Text aj mapa kapitoly kladú stratu lode do Mexického zálivu, popis fotografie uvádza trosky vo Floridskom prielive pri Key West. Anglická Wikipédia píše, že loď sa podľa pátračov „pravdepodobne potopila“ vo Floridskom prielive. Posledná hlásená poloha zo 4. 2. 1963 pritom mohla byť ešte v Mexickom zálive a trosky mohol zaniesť prúd. Rozhodnúť by sa dalo len podľa správy pobrežnej stráže.
 - Ostatné body (míle, Mariner, zoznam zlyhaní) nie sú chyby, chýbajúce citácie ostávajú ako v origináli.
