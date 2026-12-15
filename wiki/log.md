@@ -236,3 +236,15 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 **Otvorené**
 - Zvyšné nálezy sú v `navrhy/ch30-zmeny.md` a `ch31-zmeny.md`.
 - Posledná dávka: kap. 32 – 34.
+
+## [2026-12-15] písanie | Kap. 32 – 34 nanečisto (posledná dávka)
+
+**Urobené**
+- `navrhy/ch32-nanecisto.typ` (8 delení), `ch33-nanecisto.typ` (1 delenie), `ch34-nanecisto.typ` (5 delení), rovnakou metódou ako kap. 38.
+- Nezávislá kontrola všetkých troch kapitol:
+  - vrátené alebo posunuté delenia, ktoré menili väzbu textu (Boxall, _Cyclops_, Suslov, Čeľabinsk, Moore, _Sentinel_);
+  - v kap. 34 dve vecné spresnenia: „Prvá stopa prišla…“ a „až päťtisíc vtákov za jedinú noc“.
+- Kap. 34 je o dve strany dlhšia (zhrnutie prešlo na novú stranu), kniha by mala 750 strán.
+
+**Otvorené**
+- Autor číta návrhy. Nálezy z originálu sú v `navrhy/ch32-zmeny.md` až `ch34-zmeny.md`.
