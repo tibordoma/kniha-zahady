@@ -222,3 +222,17 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 **Otvorené**
 - Autor číta návrhy. Nálezy z originálu sú v `navrhy/ch30-zmeny.md` a `ch31-zmeny.md`, napríklad Putnamov citát v rámčeku kap. 31 a „pohádal o tridsaťpäť percent“.
 - Ďalšia dávka: kap. 32 – 34.
+
+## [2026-12-15] písanie | Kap. 30 a 31 nahradené návrhmi, opravy s prameňom
+
+**Urobené**
+- `typst/kapitoly/ch30.typ` a `ch31.typ` nahradené schválenými návrhmi.
+- Kap. 31, opravy na pokyn autora:
+  - Putnamov citát v rámčeku „Ako to vieme“ podľa prepisu CBS (rok 1889 hovorí komentátor);
+  - „pohádal o tridsaťpäť percent“ → „pohádal o honoráre“.
+- Kap. 30: vypustené výkladové „obhajobou“ a doplnená citácia Lizerand s. 162 – 165.
+- Kniha má s písmom Lato 748 strán.
+
+**Otvorené**
+- Zvyšné nálezy sú v `navrhy/ch30-zmeny.md` a `ch31-zmeny.md`.
+- Posledná dávka: kap. 32 – 34.

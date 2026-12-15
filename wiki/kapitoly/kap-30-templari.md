@@ -2,7 +2,7 @@
 
 - **Súbor:** `typst/kapitoly/ch30.typ`
 - **Časť:** VI. Tajné spolky a vyrobené záhady
-- **Stav:** napísaná (vznikla pred zavedením wiki)
+- **Stav:** prestavaná na čitateľnosť 2026-12-15, schválená autorom (pozri `navrhy/ch30-zmeny.md`)
 - **Prípad:** [[pripady/templari]]
 - **Susedné kapitoly:** [[kapitoly/kap-29-tutanchamonova-kliatba]] · [[kapitoly/kap-31-priorstvo-sionske]]
 

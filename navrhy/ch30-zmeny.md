@@ -1,6 +1,6 @@
 # Kap. 30 (Templári) nanečisto: zoznam zmien
 
-Návrh: `navrhy/ch30-nanecisto.typ`, na čítanie `navrhy/ch30-nanecisto.pdf` (v tlači kapitola 31, s. 427 – 442). Originál `typst/kapitoly/ch30.typ` je nezmenený.
+Návrh bol v `navrhy/ch30-nanecisto.typ` (na čítanie `navrhy/ch30-nanecisto.pdf`), po schválení nahradil originál (v tlači kapitola 31, s. 427 – 442). 
 
 **Metóda:** rovnaká ako pri kap. 38: delenie odsekov, nijaký presun. Zmenila sa jedna veta s vysloveným podmetom („Každá generácia si z templárov…“) a dve vecné nepresnosti voči Lizerandovi (pozri nižšie). Mená, výhrady aj citáty ostali. Rámčeky, obrázky, mapa, tabuľka, most a zhrnutie sú bez zmeny.
 
@@ -62,3 +62,9 @@ Podľa vášho pokynu opravovať vecné chyby s prameňom. Pri čítaní ich pro
    - vykopávky v Gisors v roku 1964 (`@desede1962` vyšiel skôr);
    - Rosslyn, Sinclairovci, brožúrka z roku 1843;
    - odsek „Boli templári vinní?“.
+
+## Opravy na pokyn autora pri nahradení (2026-12-15)
+
+- „mohol by si obhajobou ľahko sám nasadiť slučku na krk“ → „mohol by si ľahko sám nasadiť slučku na krk“. Prameň: „nisi bene deliberaret, cito posset cadere in capistrum suum“. „Obhajobou“ bol výklad.
+- Za vetu o „nevzdelanom a chudobnom rytierovi“ doplnená citácia `@lizerand1923[s. 162 – 165]` (výpoveď z 28. 11. 1309, „miles illitteratus et pauper“, overené v `raw/lizerand1923.txt`).
+- Ostatné body zoznamu (vysvetlenie „súboja“, Plaisians ako radca aj rytier, Chinon, Pierre de Bologna a Sens, chýbajúce citácie) ostávajú otvorené. Ich oprava by si vyžadovala nový text, nie spresnenie.
