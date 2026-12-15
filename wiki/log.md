@@ -208,3 +208,17 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 **Otvorené**
 - Ostatné nálezy z originálu (chýbajúce citácie, drobnosti) sú v `navrhy/ch35-zmeny.md` a `ch37-zmeny.md`.
 - Ďalšia dávka: kap. 30 a 31.
+
+## [2026-12-15] písanie | Kap. 30 a 31 nanečisto (druhá dávka)
+
+**Urobené**
+- `navrhy/ch30-nanecisto.typ` (11 delení) a `ch31-nanecisto.typ` (7 delení), rovnakou metódou, bez vypúšťania mien.
+- Nezávislá kontrola oboch kapitol:
+  - kap. 30: vrátené delenia pri Micheletovi a Paludovi a pri Ponsardovi a Pairaudovi;
+  - kap. 31: vrátené dve delenia, ktoré by ostali bez citácie, jedno posunuté, dva vyslovené podmety.
+- Kap. 30: dve vecné opravy podľa Lizeranda (s. 152 – 153). O rozhovor s Plaisiansom požiadal Molay a náklonnosť tvrdil Plaisians. Molay „dával najavo“ ohromenie. Nový prameň `raw/lizerand1923.txt`.
+- Do `rozhodnutia.md` zapísané rozšírenie prestavby na kap. 30 – 37 okrem 36, ako ho vyslovil autor.
+
+**Otvorené**
+- Autor číta návrhy. Nálezy z originálu sú v `navrhy/ch30-zmeny.md` a `ch31-zmeny.md`, napríklad Putnamov citát v rámčeku kap. 31 a „pohádal o tridsaťpäť percent“.
+- Ďalšia dávka: kap. 32 – 34.

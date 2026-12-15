@@ -10,3 +10,4 @@ Rešerše ku kapitolám, ktoré vznikli pred zavedením wiki, sa nezachovali. Pr
 - `pbs-houdini-timeline.txt` (PBS *American Experience*) – kap. 38
 - `price1940.txt` (archive.org, OCR) – kap. 39
 - `mansfield1971.txt` (USGS Circular 646, pdftotext) – kap. 37
+- `lizerand1923.txt` (archive.org, OCR, *Le dossier de l'affaire des Templiers*) – kap. 30
