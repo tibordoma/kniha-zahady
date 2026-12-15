@@ -176,3 +176,21 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 **Otvorené**
 - Kap. 39: „Prvý večer v Borley sa udialo viac ako za celý predchádzajúci rok“ sa v Priceovi nenašlo (možno Dingwall a kol. 1956 alebo vlastné zhrnutie autora).
 - Ostatné citácie, ktoré chýbali už v origináli, sú v `navrhy/ch39-zmeny.md` až `ch42-zmeny.md`.
+
+## [2026-12-15] písanie | Kap. 35 a 37 nanečisto (prvá dávka prestavby kap. 30 – 37)
+
+**Urobené**
+- Prestavba rovnakou metódou ako kap. 38, bez vypúšťania mien:
+  - `navrhy/ch35-nanecisto.typ`: len delenie odsekov, jedna veta s vysloveným podmetom („Model Gauma a Puzrina…“);
+  - `navrhy/ch37-nanecisto.typ`: delenie odsekov, jedna veta rozdelená na dve, vyslovený podmet pri správe EMBLA, citácia pri batérii presnejšie umiestnená (`@christensen2014` za žiarovkou, `@teodorani2026` za „nikdy nevyšla“).
+- Obe kapitoly skontroloval nezávislý agent. Opravené nálezy:
+  - kap. 37: vrátený presun viet o zime 1985, ktorý vyznieval ironicky;
+  - kap. 35: zlúčené späť delenie pri rádioaktivite, vyškrtnutá neoverená zopakovaná citácia `@buyanov2014`.
+- Priemerná dĺžka odseku: kap. 35 je 114 → 83 slov, kap. 37 je 111 → 80 slov.
+
+**Otvorené**
+- Autor číta návrhy, po schválení nahradiť `typst/kapitoly/ch35.typ` a `ch37.typ`.
+- Vecné nálezy z originálu sú v `navrhy/ch35-zmeny.md` a `ch37-zmeny.md`, napríklad:
+  - kap. 37: inžinier so šnúrou nebol s Mansfieldom;
+  - kap. 35: „O pol roka neskôr“ sa počíta od júla, nie od októbra 2020.
+- Ďalšie dávky: kap. 30 a 31, potom kap. 32 – 34.
