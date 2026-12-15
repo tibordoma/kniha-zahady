@@ -61,5 +61,5 @@ Nezávislý agent porovnal obe verzie. Bez pridanej citácie sú znak po znaku z
     - Commandant's Action zo 17. 3. 1964: „the vessel apparently was lost on 4 February 1963 on its approach to, or in the vicinity of, the Straits of Florida“.
   - Obe miesta ležia západne od Miami, teda mimo trojuholníka Miami – Bermudy – San Juan, ako ho kapitola vymedzuje.
   - Mapa kapitoly kladie bodku na poslednú hlásenú polohu v Mexickom zálive, čo zodpovedá prameňu. Nemenil som ju.
-  - Výhrada: samotnú správu pobrežnej stráže sa nepodarilo stiahnuť (archív web.archive.org bol nedostupný). Jej znenie som overil v dvoch nezávislých prepisoch, čo je uvedené aj v záznamovi `uscg1964msq` v `literatura.bib`.
+  - Výhrada: samotnú správu pobrežnej stráže sa nepodarilo stiahnuť (archív web.archive.org bol nedostupný). Jej znenie som overil v dvoch nezávislých prepisoch, čo je uvedené aj v zázname `uscg1964msq` v `literatura.bib`.
 - Ostatné body (míle, Mariner, zoznam zlyhaní) nie sú chyby, chýbajúce citácie ostávajú ako v origináli.
