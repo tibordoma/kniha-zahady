@@ -2,7 +2,7 @@
 
 - **Súbor:** `typst/kapitoly/ch39b.typ`
 - **Časť:** VIII. Duchovia a myseľ
-- **Stav:** napísaná (vznikla pred zavedením wiki)
+- **Stav:** prestavaná na čitateľnosť 2026-12-15, schválená autorom (zoznam zmien v `navrhy/`)
 - **Prípad:** [[pripady/poltergeisty]]
 - **Susedné kapitoly:** [[kapitoly/kap-39-strasidelne-domy]] · [[kapitoly/kap-40-warrenovci]]
 

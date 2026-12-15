@@ -162,3 +162,17 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
   - kap. 39: „myši“ vs. Priceove „rats“ a dve vety o prvom večere;
   - kap. 41: „obe vrstvy“, hoci sú tri;
   - kap. 42: „Buxtonský výbor“.
+
+## [2026-12-15] písanie | Kap. 39 – 42 nahradené návrhmi, tri vecné opravy
+
+**Urobené**
+- `typst/kapitoly/ch39.typ`, `ch39b.typ`, `ch40.typ`, `ch41.typ` a `ch42.typ` nahradené schválenými návrhmi. Zoznamy zmien ostávajú v `navrhy/`.
+- Tri vecné opravy s prameňom, overené nezávislou kontrolou:
+  - kap. 39: čiarky a myši podľa Priceovej knihy (pozorovateľ z BBC, Price myši uverejnil a odbil);
+  - kap. 41: veta, ktorá definuje dve vrstvy zápisov;
+  - kap. 42: „Výbor, ktorý skúšal sestry v Buxtone, vypočítal…“.
+- Založená stránka [[pramene/price1940]].
+
+**Otvorené**
+- Kap. 39: „Prvý večer v Borley sa udialo viac ako za celý predchádzajúci rok“ sa v Priceovi nenašlo (možno Dingwall a kol. 1956 alebo vlastné zhrnutie autora).
+- Ostatné citácie, ktoré chýbali už v origináli, sú v `navrhy/ch39-zmeny.md` až `ch42-zmeny.md`.

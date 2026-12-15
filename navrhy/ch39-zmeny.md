@@ -25,8 +25,16 @@ Návrh: `navrhy/ch39-nanecisto.typ`, na čítanie `navrhy/ch39-nanecisto.pdf` (v
 | Infrazvuk | Tri odseky: Tandy a Coventry / pokus v Londýne / pokusy s magnetickým poľom. |
 | Záver | Dve tváre strašidelného domu v dvoch odsekoch. |
 
+## Opravy po schválení (2026-12-15, s prameňom)
+
+- **Ceruzkové čiarky a myši:** pôvodný text tvrdil, že „nijaký pozorovateľ nespomenul myši“ a že myši „z príbehu vypadli“. Priceova kniha (`raw/price1940.txt`) ukazuje niečo iné:
+  - pozorovateľ s myšami je ten istý rozhlasový pracovník (S. J. de Lotbinière, BBC), ktorý vysvetlil čiarky ako značky po meraní;
+  - Price mu pri čiarkach dal za pravdu, drobnejšie čiarky však pokladal za nadprirodzené;
+  - zápis o myšiach v prílohe uverejnil a hneď odmietol („No one suggested mice“).
+
+  Text je upravený podľa toho a myši Price podľa neho „odbil“, nie „vynechal“. Pozri [[pramene/price1940]].
+
 ## Na overenie autorom (nezmenené)
 
 - Odsek o prvom večere: „Prvý večer v Borley sa udialo viac ako za celý predchádzajúci rok.“ Toto porovnanie kontrola v Priceovej knihe nenašla. Pri odchode Smithovcov Price uvádza ako dôvod zlú hygienu a vodu, chlad opisuje inde ako vlastnosť domu („excessively cold“).
-- Modrá knižka: „Price v knihe napísal, že nijaký pozorovateľ nespomenul myši.“ Price píše „never once has any observer, to my knowledge, mentioned rats“, teda potkany. O potkanoch aj myšiach („rats or mice“) píše o vetu skôr, keď hovorí, že sám nič také nepočul.
 - Pri vete o nápisoch z roku 1931 (správa z roku 1956) treba potvrdiť, či patrí `@dingwall1956` (kniha-správa), alebo `@dingwall1956b` (odpoveď Colemanovi), ktorý pôvodne stál na konci celého odseku.
