@@ -2,7 +2,7 @@
 
 - **Súbor:** `typst/kapitoly/ch38.typ`
 - **Časť:** VIII. Duchovia a myseľ
-- **Stav:** napísaná (vznikla pred zavedením wiki)
+- **Stav:** prestavaná na čitateľnosť 2026-12-15, schválená autorom (pozri `navrhy/ch38-zmeny.md`)
 - **Prípad:** [[pripady/rozhovory-s-mrtvymi]]
 - **Susedné kapitoly:** [[kapitoly/kap-37-bludicky-a-svetla-z-hessdalenu]] · [[kapitoly/kap-39-strasidelne-domy]]
 
@@ -44,8 +44,11 @@ karta-osobnosti, na-cestach, spis-skusky, zhrnutie
 
 ## Pramene
 
+Prameň pribudol pri prestavbe: `pbs-houdini`. Overené pramene: [[pramene/houdini1924]], [[pramene/doyle1926]], [[pramene/pbs-houdini]].
+
 `bohemia1901`, `capron1850`, `crookes1874`, `davenport1888`, `dni1854`, `doyle1918`, `doyle1923`, `doyle1924`, `doyle1926`, `doyle1930`, `eveningstar1924`, `eveningstar1926a`, `faraday1853a`, `gauchou2012`, `houdini1924`, `houdini1924m`, `indianapolistimes1929`, `jaspr1909`, `kellock1928`, `lodge1916`, `miller1910`, `milwaukeeleader1929`, `nickell2008`, `nyt1925`, `nytribune1888`, `nytribune1904`, `podmore1911`, `price1922`, `price1939`, `schrencknotzing1920`, `sipy1901`, `slavikova2021`, `underhill1885`, `washingtontimes1926`, `wiseman2003`
 
 ## Otvorené otázky
 
 - (nič)
+- Karta osobnosti Houdiniho: „Narodil sa ako Erik Weisz v Budapešti“ je bez prameňa. PBS dokladá Budapešť a meno Ehrich Weiss.

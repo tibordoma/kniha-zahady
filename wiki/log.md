@@ -133,3 +133,12 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 **Otvorené**
 - Po schválení autorom: nahradiť `typst/kapitoly/ch38.typ` návrhom a pokračovať kap. 39, 39b, 40, 41, 42 rovnakou metódou.
 - Karta osobnosti Houdiniho („Narodil sa ako Erik Weisz v Budapešti“) nemá prameň. PBS dokladá narodenie v Budapešti (ako Ehrich Weiss), nie maďarskú podobu mena.
+
+## [2026-12-15] písanie | Kap. 38 nahradená schváleným návrhom
+
+**Urobené**
+- `typst/kapitoly/ch38.typ` nahradená návrhom (prestavba a tri vysvetlenia s prameňmi). Zoznam zmien ostáva v `navrhy/ch38-zmeny.md`. Kniha sa prekladá, 748 strán.
+- Do `styl/drift.md` zapísané prvé dva skutočné príklady (prestrelka v jednom odseku, výsledok až na konci výhrad).
+
+**Otvorené**
+- Pokračuje kap. 39. Kap. 42 autor navrhol vynechať v domnienke, že vyšla dobre. V slepom porovnaní však bola medzi najťažšími (−0,89), autor dostal túto informáciu. Epilóg ostáva bez zmeny (rozhodnutie autora).
