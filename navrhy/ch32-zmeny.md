@@ -1,6 +1,6 @@
 # Kap. 32 (Bermudský trojuholník) nanečisto: zoznam zmien
 
-Návrh: `navrhy/ch32-nanecisto.typ`, na čítanie `navrhy/ch32-nanecisto.pdf` (v tlači kapitola 33, s. 461 – 476). Originál `typst/kapitoly/ch32.typ` je nezmenený.
+Návrh bol v `navrhy/ch32-nanecisto.typ` (na čítanie `navrhy/ch32-nanecisto.pdf`), po schválení nahradil originál (v tlači kapitola 33, s. 461 – 476). 
 
 **Metóda:** rovnaká ako pri kap. 38: len delenie odsekov, nijaký presun ani zmena vety. Mená, výhrady aj citáty ostali. Rámčeky, obrázky, tabuľky, verdikt, most a zhrnutie sú bez zmeny.
 
@@ -49,3 +49,8 @@ Nezávislý agent porovnal obe verzie. Bez pridanej citácie sú znak po znaku z
    - _Proteus_ a _Nereus_, van Deurs, _München_;
    - celý odsek o _Marine Sulphur Queen_;
    - rámček o Gernonovi.
+
+## Pri nahradení (2026-12-15)
+
+- **_Marine Sulphur Queen_: nezmenené, na rozhodnutie autora.** Text aj mapa kapitoly kladú stratu lode do Mexického zálivu, popis fotografie uvádza trosky vo Floridskom prieliv pri Key West. Anglická Wikipédia píše, že loď sa podľa pátračov „pravdepodobne potopila“ vo Floridskom prielive. Posledná hlásená poloha zo 4. 2. 1963 pritom mohla byť ešte v Mexickom zálive a trosky mohol zaniesť prúd. Rozhodnúť by sa dalo len podľa správy pobrežnej stráže.
+- Ostatné body (míle, Mariner, zoznam zlyhaní) nie sú chyby, chýbajúce citácie ostávajú ako v origináli.

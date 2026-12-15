@@ -248,3 +248,18 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 
 **Otvorené**
 - Autor číta návrhy. Nálezy z originálu sú v `navrhy/ch32-zmeny.md` až `ch34-zmeny.md`.
+
+## [2026-12-15] písanie | Kap. 32 – 34 nahradené návrhmi, opravy s prameňom
+
+**Urobené**
+- `typst/kapitoly/ch32.typ`, `ch33.typ` a `ch34.typ` nahradené schválenými návrhmi. Prestavba kap. 30 – 42 (okrem 36) je tým hotová.
+- Opravy s prameňom (na pokyn autora):
+  - kap. 33: úlomok z Čebarkuľu asi 540 kg (`@kocherov2014`);
+  - kap. 34: Chicago 2023 podľa *Chicago Sun-Times* (`@suntimes2023`), veta o Evanovi Hunterovi oddelená od _Sentinelu_, odkazy na biblické verše.
+- Overené a správne: `@kresak1978` pri jamách v rašeline (poznámka na s. 129).
+- Kniha má s písmom Lato 750 strán (kap. 34 je o dve strany dlhšia).
+
+**Otvorené (na rozhodnutie autora)**
+- Kap. 32: kde sa stratila _Marine Sulphur Queen_ (Mexický záliv podľa textu a mapy, Floridský prieliv podľa pátračov).
+- Kap. 34: Hunter bez citácie, „psy a mačky ostali zdravé“, obleky „zo zvyku“.
+- Chýbajúce citácie z originálov sú v `navrhy/ch30-zmeny.md` až `ch42-zmeny.md`.

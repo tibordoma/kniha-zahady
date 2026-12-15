@@ -1,6 +1,6 @@
 # Kap. 34 (Keď z neba padajú vtáky) nanečisto: zoznam zmien
 
-Návrh: `navrhy/ch34-nanecisto.typ`, na čítanie `navrhy/ch34-nanecisto.pdf` (v tlači kapitola 35, s. 489 – 505). Originál `typst/kapitoly/ch34.typ` je nezmenený.
+Návrh bol v `navrhy/ch34-nanecisto.typ` (na čítanie `navrhy/ch34-nanecisto.pdf`), po schválení nahradil originál (v tlači kapitola 35, s. 489 – 505). 
 
 **Metóda:** rovnaká ako pri kap. 38: delenie odsekov, nijaký presun. Pribudla jedna zopakovaná citácia `@borenstein2011`, lebo Wiensov výrok overila kontrola v článku AP/Borenstein. Dve vecné spresnenia sú opísané nižšie.
 
@@ -45,3 +45,16 @@ Vecné spresnenia (na pokyn autora opravovať vecné chyby):
    - rámček o filme _Vtáky_;
    - mechanizmus kyseliny domoovej;
    - časť rámčeka U nás (Bratislava 2016, odhad Českej ornitologickej spoločnosti).
+
+## Opravy pri nahradení (2026-12-15)
+
+| Miesto | Zmena | Prameň |
+|---|---|---|
+| Evan Hunter | Veta je oddelená: „Podľa samotného _Sentinelu_ to tak nebolo: film už chystal a z Capitoly si Hitchcock vzal len podklad. Scenárista Evan Hunter začal na scenári pracovať o mesiac neskôr.“ Údaj o Hunterovi sa tak už nepripisuje _Sentinelu_. | Kontrola našla september 1961 v Hitchcockovej chronológii a v Hunterových spomienkach *Me and Hitch* (1997). Sám som to overiť nedokázal, citácia preto chýba. |
+| Chicago 2023 | „ornitológovia z neďalekého prírodovedného múzea ich zbierali na chodníkoch“ → „dobrovoľníci zo spolku, ktorý v meste sleduje nárazy vtákov, ich zbierali na chodníkoch, neďaleké prírodovedné múzeum ich zdokumentovalo a uložilo do zbierok… @suntimes2023“ | *Chicago Sun-Times*, 6. 10. 2023: „Her organization [Chicago Bird Collision Monitors] tracks and collects birds… The Field Museum documents and preserves the birds“. Nový záznam v `literatura.bib`. |
+| Mýtus o Biblii | doplnené odkazy (Ozeáš 4, 3) a (Štvrtá kniha Mojžišova 11, 31) | Biblia; zápis rovnaký ako v kap. 38 |
+
+Nezmenené, prameň sa nenašiel:
+- „psy a mačky ostali zdravé“;
+- „Firma obleky používala len zo zvyku“;
+- hodiny v Jatinge, kde nejde o rozpor (Gee uvádza najlepší čas 19 – 22 h, rámček čas príletu 18 – 22 h).

@@ -2,7 +2,7 @@
 
 - **Súbor:** `typst/kapitoly/ch33.typ`
 - **Časť:** VII. Záhadné miesta a udalosti
-- **Stav:** napísaná (vznikla pred zavedením wiki)
+- **Stav:** prestavaná na čitateľnosť 2026-12-15, schválená autorom (pozri `navrhy/ch33-zmeny.md`)
 - **Prípad:** [[pripady/tunguzska-udalost]]
 - **Susedné kapitoly:** [[kapitoly/kap-32-bermudsky-trojuholnik]] · [[kapitoly/kap-34-ked-z-neba-padaju-vtaky]]
 

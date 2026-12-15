@@ -1,6 +1,6 @@
 # Kap. 33 (Tunguzská udalosť) nanečisto: zoznam zmien
 
-Návrh: `navrhy/ch33-nanecisto.typ`, na čítanie `navrhy/ch33-nanecisto.pdf` (v tlači kapitola 34, s. 477 – 488). Originál `typst/kapitoly/ch33.typ` je nezmenený.
+Návrh bol v `navrhy/ch33-nanecisto.typ` (na čítanie `navrhy/ch33-nanecisto.pdf`), po schválení nahradil originál (v tlači kapitola 34, s. 477 – 488). 
 
 **Výsledok:** kapitola je dobre stavaná a po kontrole v nej ostalo jediné delenie odseku. Kežma má vlastný odsek a výhybňa Ľaľka (630 km) vlastný, začína sa „A na výhybni Ľaľka…“. Text aj citácie sú inak s originálom doslovne zhodné. Odsekov výkladu je 23 → 24.
 
@@ -23,3 +23,12 @@ Pôvodné „A na výhybni Ľaľka“ ostalo, lebo zachováva stupňovanie vzdia
    - Magankan a vtáky Agdy „podľa Suslova“ (bez `@suslov1967`);
    - Kulikov životopis a smrť;
    - dva superlatívy v závere.
+
+## Opravy pri nahradení (2026-12-15)
+
+| Miesto | Predtým | Teraz | Prameň |
+|---|---|---|---|
+| Čeľabinsk | „Najväčší úlomok s hmotnosťou šesťstopäťdesiatštyri kilogramov…“ | „…s hmotnosťou asi päťstoštyridsať kilogramov… @kocherov2014“ | Kocherov a kol., 45th LPSC (2014), č. 2227: hlavná hmota „about 540 kg“. Údaj 654 kg pochádza z tlačových správ pri vyťahovaní. Nový záznam v `literatura.bib`. |
+
+Overené, nezmenené:
+- `@kresak1978` pri jamách v rašeline je správna citácia. Kresák v poznámke pod čiarou na s. 129 píše: „The suspected shallow dips, reported by earlier expeditions, have been explained by the persistent operation of freezing and melting ice-cover.“ Doslova sedí aj citát v rámčeku U nás („Apart from the obvious fictions and speculations…“).
