@@ -142,3 +142,23 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 
 **Otvorené**
 - Pokračuje kap. 39. Kap. 42 autor navrhol vynechať v domnienke, že vyšla dobre. V slepom porovnaní však bola medzi najťažšími (−0,89), autor dostal túto informáciu. Epilóg ostáva bez zmeny (rozhodnutie autora).
+
+## [2026-12-15] písanie | Kap. 39, 39b, 40, 41, 42 nanečisto
+
+**Urobené**
+- Všetky kapitoly od 39 po 42 sú prestavané rovnakou metódou ako kap. 38: len delenie odsekov, zopakovanie citácie pri novom odseku a pri kap. 41 jedna veta s vysloveným podmetom („Rey však pridal…“). Text bez citácií je inak s originálmi doslovne zhodný.
+- Každú kapitolu skontroloval nezávislý agent. Opravené nálezy:
+  - kap. 40: zrušený presun viet v Enfielde, ktorý pripísal Brittlove tvrdenia nesprávnemu listu;
+  - kap. 41: dve chybné citácie;
+  - kap. 42: citácia pri vežiach doplnená na `@kress1977 @stillman1975`, citácia pri liste Soalovho brata odstránená, delenie pri „Výbor vypočítal“ vrátené;
+  - kap. 39b: delenie pri Rosenheime vrátené (*Spiegel* lampy na chodbe neuvádza, overené na spiegel.de).
+- Kap. 39: citácie `@price1940` overené v `raw/price1940.txt` (nový prameň v `raw/`).
+- Meranie po prestavbe: priemerná dĺžka odseku v kap. 38 – 42 je 76 – 91 slov (predtým 116 – 149), v dobrých kapitolách je 74 – 98. Pokles „kľukatých odsekov“ je čiastočne mechanický, lebo sa počítajú po odsekoch.
+- Zoznamy zmien a nálezy na overenie sú v `navrhy/ch39-zmeny.md` až `ch42-zmeny.md`.
+
+**Otvorené**
+- Autor číta návrhy. Po schválení nahradiť `typst/kapitoly/ch39 – ch42`.
+- Vecné nálezy pre autora (nezmenené):
+  - kap. 39: „myši“ vs. Priceove „rats“ a dve vety o prvom večere;
+  - kap. 41: „obe vrstvy“, hoci sú tri;
+  - kap. 42: „Buxtonský výbor“.
