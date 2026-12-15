@@ -6,7 +6,7 @@ Návrh: `navrhy/ch35-nanecisto.typ`, na čítanie `navrhy/ch35-nanecisto.pdf` (v
 
 **Strojová kontrola:** text bez citácií je okrem tejto jednej vety s originálom doslovne zhodný. Pribudla len jedna zopakovaná citácia: `@levasov1959` pri novom odseku o meraní rádioaktivity.
 
-**Meranie:** 27 odsekov výkladu → 37. Priemerná dĺžka odseku je 114 → 81 slov, najdlhší má 221 → 148 slov.
+**Meranie:** 27 odsekov výkladu → 37. Priemerná dĺžka odseku je 114 → 83 slov, najdlhší má 221 → 148 slov.
 
 ## Čo sa zmenilo
 
