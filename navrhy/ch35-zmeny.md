@@ -1,6 +1,6 @@
 # Kap. 35 (Ďatlovov priesmyk) nanečisto: zoznam zmien
 
-Návrh: `navrhy/ch35-nanecisto.typ`, na čítanie `navrhy/ch35-nanecisto.pdf` (v tlači kapitola 36, s. 505 – 518). Originál `typst/kapitoly/ch35.typ` je nezmenený.
+Návrh bol v `navrhy/ch35-nanecisto.typ` (na čítanie `navrhy/ch35-nanecisto.pdf`), po schválení nahradil originál (v tlači kapitola 36, s. 505 – 518). 
 
 **Metóda:** rovnaká ako pri kap. 38, ale tu stačilo len delenie odsekov. Nijaká veta sa nepresunula. Zmenila sa jediná: „Ich model postupuje…“ → „Model Gauma a Puzrina postupuje…“, lebo „ich“ by na začiatku nového odseku odkazovalo na vzdialený podmet. Mená, výhrady aj citáty ostali. Rámčeky, obrázky, tabuľka hypotéz, verdikt a most sú bez zmeny.
 
@@ -58,3 +58,12 @@ Tieto miesta sú v origináli a prestavba na ne nesiahla. Ak budete chcieť, vys
    - posledné dve vety o lavínach z roku 2022 (patria asi k `@puzrin2022`);
    - mlčanie v ZSSR;
    - rámček Na cestách.
+
+
+## Vecná oprava (na pokyn autora, 2026-12-15)
+
+| Miesto | Oprava | Prameň |
+|---|---|---|
+| Gaume a Puzrin | „O pol roka po tlačovej konferencii vyšla štúdia…“ (predtým „O pol roka neskôr“, čo sa čítalo od októbra 2020) | tlačová konferencia 11. 7. 2020 (`@interfax2020datlov`), štúdia vyšla 28. 1. 2021 (nature.com, *Communications Earth & Environment*) |
+
+Kapitola potom nahradila `typst/kapitoly/ch35.typ`.

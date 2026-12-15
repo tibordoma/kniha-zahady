@@ -2,7 +2,7 @@
 
 - **Súbor:** `typst/kapitoly/ch37.typ`
 - **Časť:** VII. Záhadné miesta a udalosti
-- **Stav:** napísaná (vznikla pred zavedením wiki)
+- **Stav:** prestavaná na čitateľnosť 2026-12-15, schválená autorom (pozri `navrhy/ch37-zmeny.md`)
 - **Prípad:** [[pripady/svetla-z-hessdalenu]]
 - **Susedné kapitoly:** [[kapitoly/kap-36-mary-celeste]] · [[kapitoly/kap-38-spiritisti]]
 

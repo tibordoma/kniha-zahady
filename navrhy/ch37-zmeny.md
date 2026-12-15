@@ -1,6 +1,6 @@
 # Kap. 37 (Bludičky a Hessdalen) nanečisto: zoznam zmien
 
-Návrh: `navrhy/ch37-nanecisto.typ`, na čítanie `navrhy/ch37-nanecisto.pdf` (v tlači kapitola 38, s. 531 – 544). Originál `typst/kapitoly/ch37.typ` je nezmenený.
+Návrh bol v `navrhy/ch37-nanecisto.typ` (na čítanie `navrhy/ch37-nanecisto.pdf`), po schválení nahradil originál (v tlači kapitola 38, s. 531 – 544). 
 
 **Metóda:** rovnaká ako pri kap. 38. Odseky sú rozdelené, jedna dlhá veta je rozdelená na dve a pri správe EMBLA je vyslovený podmet. Nijaká veta sa nepresunula. Mená, výhrady aj citáty ostali. Rámčeky, obrázky, verdikt, tabuľka a most sú bez zmeny.
 
@@ -56,3 +56,13 @@ Tieto miesta sú v origináli a prestavba na ne nesiahla. Ak budete chcieť, vys
    - „Pri štyroch z desiatich hlásení“ nasleduje hneď po 53 hláseniach a chýba, že ide o hlásenia z 11. – 14. februára.
    - Devätnásť kilovatov (Teodorani 2004) a sto kilovatov (EMBLA 2002) idú za sebou bez vysvetlenia rozdielu.
    - Nemenovaný „iný geológ“ je D. B. Sterrett (1913). Doplniť meno je len voliteľné.
+
+
+## Vecné opravy (na pokyn autora, 2026-12-15)
+
+| Miesto | Oprava | Prameň |
+|---|---|---|
+| Brown Mountain | „Najzaujímavejšie však bolo, čo sa ukázalo pri ľuďoch.“ (predtým „čo videl“) a „Inžinier, ktorý si už niekoľko rokov predtým natiahol šnúru…“ | `@mansfield1971`, s. 17: „Some years ago McNeilly Du Bose…“, text v `raw/mansfield1971.txt` |
+| Čo z toho plynie | „Inžinier so šnúrou, o ktorom písal Mansfield, robil presne to…“ (predtým „Mansfieldov inžinier“) | tamže |
+
+Kapitola potom nahradila `typst/kapitoly/ch37.typ`.

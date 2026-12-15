@@ -194,3 +194,17 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
   - kap. 37: inžinier so šnúrou nebol s Mansfieldom;
   - kap. 35: „O pol roka neskôr“ sa počíta od júla, nie od októbra 2020.
 - Ďalšie dávky: kap. 30 a 31, potom kap. 32 – 34.
+
+## [2026-12-15] písanie | Kap. 35 a 37 nahradené návrhmi, dve vecné opravy
+
+**Urobené**
+- `typst/kapitoly/ch35.typ` a `ch37.typ` nahradené schválenými návrhmi. Zoznamy zmien ostávajú v `navrhy/`.
+- Dve vecné opravy s prameňom (na pokyn autora):
+  - kap. 37: inžinier so šnúrou urobil pokus „už niekoľko rokov predtým“ a nie je „Mansfieldov“ (Mansfield 1971, s. 17);
+  - kap. 35: „O pol roka po tlačovej konferencii vyšla štúdia…“ (štúdia vyšla 28. 1. 2021).
+- Nový prameň `raw/mansfield1971.txt` a stránka [[pramene/mansfield1971]]. Doplnený zoznam súborov v `raw/README.md`.
+- Kniha má po preložení s písmom Lato 748 strán.
+
+**Otvorené**
+- Ostatné nálezy z originálu (chýbajúce citácie, drobnosti) sú v `navrhy/ch35-zmeny.md` a `ch37-zmeny.md`.
+- Ďalšia dávka: kap. 30 a 31.
