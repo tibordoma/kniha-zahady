@@ -121,3 +121,15 @@ Chronologický záznam: dátum, čo sa urobilo, čo ostalo otvorené. Nové záz
 **Otvorené**
 - Autor číta návrh. Podľa jeho dojmu sa rozhodne, či metóda stačí, alebo treba aj krátenie epizód (na rozhodnutie autora).
 - Tri miesta, ktoré by si žiadali zásah do obsahu, sú v `ch38-zmeny.md` (Saul, „dve tvrdenia“, oprava rokov).
+
+## [2026-12-15] písanie | Kap. 38 nanečisto: tri vysvetlenia s prameňmi
+
+**Urobené**
+- Autor návrh kap. 38 prijal („určite omnoho lepšie“) a požiadal stručne vysvetliť tri ťažké miesta bez tvrdenia čohokoľvek navyše, s prameňom.
+- Pramene stiahnuté do `raw/`: `houdini1924.txt`, `doyle1926.txt`, `kellock1928.txt` (archive.org, OCR) a `pbs-houdini-timeline.txt`. Kellock 35 rokov nedokladá, opakuje legendu o narodení v Appletone. Stránka Library of Congress automatické stiahnutie odmietla.
+- Doplnený prameň `pbs-houdini` do `typst/literatura.bib`. Založené stránky [[pramene/houdini1924]], [[pramene/doyle1926]], [[pramene/pbs-houdini]].
+- Vysvetlenia sú v `navrhy/ch38-nanecisto.typ`, prehľad je v `navrhy/ch38-zmeny.md`.
+
+**Otvorené**
+- Po schválení autorom: nahradiť `typst/kapitoly/ch38.typ` návrhom a pokračovať kap. 39, 39b, 40, 41, 42 rovnakou metódou.
+- Karta osobnosti Houdiniho („Narodil sa ako Erik Weisz v Budapešti“) nemá prameň. PBS dokladá narodenie v Budapešti (ako Ehrich Weiss), nie maďarskú podobu mena.

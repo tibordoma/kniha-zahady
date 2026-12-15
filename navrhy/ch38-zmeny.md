@@ -44,9 +44,18 @@ Návrh je v `navrhy/ch38-nanecisto.typ`. Na čítanie je `navrhy/ch38-nanecisto.
 
 Úvodná scéna, karta skúšky, všetky rámčeky, obrázky, verdikt, most a záverečné rámčeky. Nijaká epizóda nebola vypustená. Dĺžka je rovnaká.
 
+## Vysvetlené miesta (na pokyn autora, 2026-12-15)
+
+Autor požiadal tri ťažké miesta stručne vysvetliť, netvrdiť nič navyše a k vysvetleniu nájsť prameň.
+
+| Miesto | Vysvetlenie | Prameň |
+|---|---|---|
+| „aj Saul je medzi prorokmi“ | Doyle veril, že meno „Powell“ vložili Houdinimu do ruky duchovia. Výrok je biblický údiv Saulových známych, keď ho uvideli prorokovať (1 Sam 10, 11 – 12). Aj pochybovač teda podľa Doyla písal ako médium. Doyle mu o pár dní napísal, že si svoje schopnosti iste ešte vyskúša. Doplnené aj to, že Houdini podľa vlastných slov napísal meno úplne vedome. | `@houdini1924`, s. 154 – 156 (Doylove slová a list z 20. 6. 1922), text v `raw/houdini1924.txt` |
+| „takmer päťdesiat rokov, v skutočnosti tridsaťpäť“ | Hlavná námietka (matka nevedela po anglicky) ostala neprerušená. Oprava je presunutá na koniec odseku: matka žila v Amerike 35 rokov, od roku 1878 do smrti v roku 1913. | nový prameň `@pbs-houdini` (časová os PBS *American Experience*), doplnený do `literatura.bib`, text v `raw/pbs-houdini-timeline.txt` |
+| „Doložené sú len dve tvrdenia samotných sestier“ | Pred vetu doplnené, čo sa nimi dokladá: „Koľko za priznanie dostala, sa z prameňov presne nedozvieme.“ | `@doyle1926`: list Kate zo 17. 11. 1888 („fifteen hundred dollars clear“) a rozhovor s Maggie z roku 1889 („five hundred and fifty dollars“), text v `raw/doyle1926.txt` |
+
+Stránky prameňov: [[pramene/houdini1924]], [[pramene/doyle1926]], [[pramene/pbs-houdini]].
+
 ## Na rozhodnutie autora (nezmenené, lebo by to už bol zásah do obsahu)
 
-- „aj Saul je medzi prorokmi“: biblický obrat bez vysvetlenia. Čitateľ-laik sa pri ňom zarazí.
-- „Doložené sú len dve tvrdenia samotných sestier“: čitateľ nevie, čo sa nimi dokladá.
-- Oprava „takmer päťdesiat rokov, v skutočnosti tridsaťpäť“ odvádza pozornosť od hlavnej námietky (matka nevedela po anglicky).
 - Kapitola ostáva dlhá. Ak by bola ešte ťažká, ďalším krokom by bolo vypustiť vedľajšie epizódy, napríklad petíciu v Senáte, dinosaury na večeri kúzelníkov alebo pohreb Maggie.
