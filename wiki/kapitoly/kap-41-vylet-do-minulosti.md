@@ -2,7 +2,7 @@
 
 - **Súbor:** `typst/kapitoly/ch41.typ`
 - **Časť:** VIII. Duchovia a myseľ
-- **Stav:** napísaná (vznikla pred zavedením wiki)
+- **Stav:** prestavaná na čitateľnosť 2026-12-15, schválená autorom (zoznam zmien v `navrhy/`)
 - **Prípad:** [[pripady/vylet-do-minulosti-vo-versailles]]
 - **Susedné kapitoly:** [[kapitoly/kap-40-warrenovci]] · [[kapitoly/kap-42-telepatia-a-projekt-stargate]]
 

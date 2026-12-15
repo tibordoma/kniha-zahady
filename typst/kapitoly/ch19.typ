@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.1": *
 #import "../styl.typ": *
 
 = Atlantída: Platónov príbeh a Santorini

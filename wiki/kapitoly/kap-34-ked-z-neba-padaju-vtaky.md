@@ -2,7 +2,7 @@
 
 - **Súbor:** `typst/kapitoly/ch34.typ`
 - **Časť:** VII. Záhadné miesta a udalosti
-- **Stav:** napísaná (vznikla pred zavedením wiki)
+- **Stav:** prestavaná na čitateľnosť 2026-12-15, schválená autorom (pozri `navrhy/ch34-zmeny.md`)
 - **Prípad:** [[pripady/dazd-vtakov-v-beebe]]
 - **Susedné kapitoly:** [[kapitoly/kap-33-tunguzska-udalost]] · [[kapitoly/kap-35-datlovov-priesmyk]]
 

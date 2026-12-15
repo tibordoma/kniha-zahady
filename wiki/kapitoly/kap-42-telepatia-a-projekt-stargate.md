@@ -2,7 +2,7 @@
 
 - **Súbor:** `typst/kapitoly/ch42.typ`
 - **Časť:** VIII. Duchovia a myseľ
-- **Stav:** napísaná (vznikla pred zavedením wiki)
+- **Stav:** prestavaná na čitateľnosť 2026-12-15, schválená autorom (zoznam zmien v `navrhy/`)
 - **Prípad:** [[pripady/telepatia-a-videnie-na-dialku]]
 - **Susedné kapitoly:** [[kapitoly/kap-41-vylet-do-minulosti]] · [[kapitoly/epilog]]
 

@@ -2,7 +2,7 @@
 
 - **Súbor:** `typst/kapitoly/ch35.typ`
 - **Časť:** VII. Záhadné miesta a udalosti
-- **Stav:** napísaná (vznikla pred zavedením wiki)
+- **Stav:** prestavaná na čitateľnosť 2026-12-15, schválená autorom (pozri `navrhy/ch35-zmeny.md`)
 - **Prípad:** [[pripady/datlovov-priesmyk]]
 - **Susedné kapitoly:** [[kapitoly/kap-34-ked-z-neba-padaju-vtaky]] · [[kapitoly/kap-36-mary-celeste]]
 

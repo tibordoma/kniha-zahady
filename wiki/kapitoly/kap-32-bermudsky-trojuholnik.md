@@ -2,7 +2,7 @@
 
 - **Súbor:** `typst/kapitoly/ch32.typ`
 - **Časť:** VII. Záhadné miesta a udalosti
-- **Stav:** napísaná (vznikla pred zavedením wiki)
+- **Stav:** prestavaná na čitateľnosť 2026-12-15, schválená autorom (pozri `navrhy/ch32-zmeny.md`)
 - **Prípad:** [[pripady/bermudsky-trojuholnik-a-let-19]]
 - **Susedné kapitoly:** [[kapitoly/kap-31-priorstvo-sionske]] · [[kapitoly/kap-33-tunguzska-udalost]]
 

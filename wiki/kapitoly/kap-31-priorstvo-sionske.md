@@ -2,7 +2,7 @@
 
 - **Súbor:** `typst/kapitoly/ch31.typ`
 - **Časť:** VI. Tajné spolky a vyrobené záhady
-- **Stav:** napísaná (vznikla pred zavedením wiki)
+- **Stav:** prestavaná na čitateľnosť 2026-12-15, schválená autorom (pozri `navrhy/ch31-zmeny.md`)
 - **Prípad:** [[pripady/priorstvo-sionske]]
 - **Susedné kapitoly:** [[kapitoly/kap-30-templari]] · [[kapitoly/kap-32-bermudsky-trojuholnik]]
 

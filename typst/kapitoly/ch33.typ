@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.1": *
 #import "../styl.typ": *
 
 = Tunguzská udalosť: výbuch, po ktorom neostal kráter
@@ -34,7 +34,9 @@ Ešte bližšie boli Evenkovia, ktorí kočovali so stádami sobov po tajge. Bra
 
 Tieto výpovede zapísal až v roku 1926 Innokentij Suslov, ktorý pomáhal národom severu a vypytoval sa asi šesťdesiatich Evenkov na faktóriách pri Podkamennej Tunguzke. Dlhé priame reči, ako ich poznáme dnes, uverejnil až o štyridsať rokov neskôr. Treba ich teda čítať ako spomienky, nie ako záznam. Z rovnakých výpovedí vyvodil americký astronóm Peter Jenniskens s kolegami v roku 2019, že výbuch zabil najmenej troch ľudí. Ivan na následky zranenia neskôr zomrel, starý Ľurbuman sa podľa syna „zľakol a zomrel“ a zahynul aj šaman Ujban @jenniskens2019. Často opakovaná veta, že Tunguzka nemala nijaké obete, teda nie je celkom presná. Evenkovia svojich mŕtvych pochovávali tam, kde zomreli, a o mieste, ktoré pokladali za prekliate, nechceli hovoriť.
 
-Výbuch počuli a cítili na obrovskom území (obrázok~@fig:mapa-svedkov). V dedine Kežma na rieke Angara, dvestodvadsať kilometrov od miesta výbuchu, sa o 7.43 podľa miestnych hodín ozval „strašný úder sprevádzaný podzemným otrasom, od ktorého sa doslova triasli budovy“. Potom sa päť až šesť minút ozývalo „presne ako streľba z diel“, päťdesiat až šesťdesiat úderov, a kravy a kone na ostrove oproti dedine začali revať a pobehovať. Aj tamojší dopisovateľ videl „obrovský plameň, ktorý rozdvojil nebo“ @vasiljev1981. Tú istú predstavu rozdvojeného neba použili ľudia vo Vanavare aj v Kežme nezávisle od seba. A na výhybni Ľaľka pri meste Kansk, šesťstotridsať kilometrov od miesta výbuchu, zastavil rušňovodič Grjaznov nákladný vlak č. 92. Hukot a otras vzduchu ho tak vyľakali, že si myslel, že sa vlak vykoľajil alebo že v ňom niečo vybuchlo @vasiljev1981.
+Výbuch počuli a cítili na obrovskom území (obrázok~@fig:mapa-svedkov). V dedine Kežma na rieke Angara, dvestodvadsať kilometrov od miesta výbuchu, sa o 7.43 podľa miestnych hodín ozval „strašný úder sprevádzaný podzemným otrasom, od ktorého sa doslova triasli budovy“. Potom sa päť až šesť minút ozývalo „presne ako streľba z diel“, päťdesiat až šesťdesiat úderov, a kravy a kone na ostrove oproti dedine začali revať a pobehovať. Aj tamojší dopisovateľ videl „obrovský plameň, ktorý rozdvojil nebo“ @vasiljev1981. Tú istú predstavu rozdvojeného neba použili ľudia vo Vanavare aj v Kežme nezávisle od seba.
+
+A na výhybni Ľaľka pri meste Kansk, šesťstotridsať kilometrov od miesta výbuchu, zastavil rušňovodič Grjaznov nákladný vlak č. 92. Hukot a otras vzduchu ho tak vyľakali, že si myslel, že sa vlak vykoľajil alebo že v ňom niečo vybuchlo @vasiljev1981.
 
 #figure(
   image("../obrazky/ch33/33-03-mapa-svedkov.svg", width: 100%),
@@ -137,7 +139,7 @@ Ráno 15. februára 2013 vletel nad ruské mesto Čeľabinsk na Urale asteroid s
   caption: [Stopa čeľabinského bolidu na oblohe ráno 15. februára 2013. Foto: Nikita Plekhanov, Wikimedia Commons, CC BY-SA 3.0],
 ) <fig:celjabinsk>
 
-Kým Kulik čakal na prvé svedectvá roky, Čeľabinsk natočili stovky palubných kamier v autách, ktoré si ruskí vodiči montujú kvôli poistným sporom. Z týchto záznamov vypočítali českí astronómovia Jiří Borovička a Pavel Spurný z Ondřejova s kolegami dráhu telesa v atmosfére aj jeho pôvodnú dráhu okolo Slnka @borovicka2013chel. Najväčší úlomok s hmotnosťou šesťstopäťdesiatštyri kilogramov vytiahli potápači v októbri 2013 zo dna jazera Čebarkuľ. Čeľabinský asteroid bol oproti tunguzskému malý (obrázok~@fig:tunguzka-celjabinsk), a predsa ukázal všetko, čo sa na Tunguzke dalo len rekonštruovať: ohnivú guľu, výbuch vo vzduchu, tlakovú vlnu, ktorá prišla až po záblesku, a takmer nijaké úlomky v porovnaní s veľkosťou telesa. Rovnako to dnes funguje aj nad Slovenskom: košický meteorit z roku 2010, o ktorom bola reč v kapitole o svetlách na oblohe, zachytili kamery a jeho úlomky sa našli o niekoľko týždňov neskôr.
+Kým Kulik čakal na prvé svedectvá roky, Čeľabinsk natočili stovky palubných kamier v autách, ktoré si ruskí vodiči montujú kvôli poistným sporom. Z týchto záznamov vypočítali českí astronómovia Jiří Borovička a Pavel Spurný z Ondřejova s kolegami dráhu telesa v atmosfére aj jeho pôvodnú dráhu okolo Slnka @borovicka2013chel. Najväčší úlomok s hmotnosťou asi päťstoštyridsať kilogramov vytiahli potápači v októbri 2013 zo dna jazera Čebarkuľ @kocherov2014. Čeľabinský asteroid bol oproti tunguzskému malý (obrázok~@fig:tunguzka-celjabinsk), a predsa ukázal všetko, čo sa na Tunguzke dalo len rekonštruovať: ohnivú guľu, výbuch vo vzduchu, tlakovú vlnu, ktorá prišla až po záblesku, a takmer nijaké úlomky v porovnaní s veľkosťou telesa. Rovnako to dnes funguje aj nad Slovenskom: košický meteorit z roku 2010, o ktorom bola reč v kapitole o svetlách na oblohe, zachytili kamery a jeho úlomky sa našli o niekoľko týždňov neskôr.
 
 #figure(
   image("../obrazky/ch33/33-07-tunguzka-celjabinsk.svg", width: 100%),

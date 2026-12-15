@@ -2,7 +2,7 @@
 
 - **Súbor:** `typst/kapitoly/ch39.typ`
 - **Časť:** VIII. Duchovia a myseľ
-- **Stav:** napísaná (vznikla pred zavedením wiki)
+- **Stav:** prestavaná na čitateľnosť 2026-12-15, schválená autorom (zoznam zmien v `navrhy/`)
 - **Prípad:** [[pripady/strasidelne-domy]]
 - **Susedné kapitoly:** [[kapitoly/kap-38-spiritisti]] · [[kapitoly/kap-39b-poltergeisty]]
 

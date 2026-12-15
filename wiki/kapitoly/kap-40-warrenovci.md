@@ -2,7 +2,7 @@
 
 - **Súbor:** `typst/kapitoly/ch40.typ`
 - **Časť:** VIII. Duchovia a myseľ
-- **Stav:** napísaná (vznikla pred zavedením wiki)
+- **Stav:** prestavaná na čitateľnosť 2026-12-15, schválená autorom (zoznam zmien v `navrhy/`)
 - **Prípad:** [[pripady/ed-a-lorraine-warrenovci]]
 - **Susedné kapitoly:** [[kapitoly/kap-39b-poltergeisty]] · [[kapitoly/kap-41-vylet-do-minulosti]]
 

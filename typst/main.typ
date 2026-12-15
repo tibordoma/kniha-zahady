@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.1": *
 #import "sk-lokalizacia.typ": sk
 #import "styl.typ": *
 
@@ -47,6 +47,14 @@
     part-numbering: "I",      // Časť I, II, III ...
   ),
 )
+
+// bookly 5.3 pozná len jazyky en, de, fr, es, it, pt, zh a pri inom jazyku
+// prepne text na angličtinu (delenie slov, úvodzovky). Slovenčina sa preto
+// nastavuje ešte raz tu, hneď za šablónou.
+#set text(lang: "sk")
+
+// Nadpis kapitoly s oválom na celú šírku textu (pozri styl.typ).
+#show: nadpis-kapitoly
 
 // ---- Verzia knihy -------------------------------------------------------
 // "osobna" = s fotografiami, ktoré sú v EÚ ešte chránené autorským právom;

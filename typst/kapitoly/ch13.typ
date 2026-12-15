@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.1": *
 #import "../styl.typ": *
 
 = Blízke stretnutia a únosy: Hynekova stupnica, Hillovci a Rendlesham

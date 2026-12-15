@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.1": *
 #import "../styl.typ": *
 
 // Zoznam obrázkov s licenciami Creative Commons. Licencie CC 2.0 – 3.0

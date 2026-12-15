@@ -48,3 +48,6 @@ Každé rozhodnutie má jeden riadok s dátumom a dôvodom. Model tento súbor �
 - 2026-12-14 · Most k ďalšej kapitole ostáva tam, kde je: do kap. 28 pred verdiktom, od kap. 29 za ním. Rozhodol autor.
 - 2026-12-14 · Webová verzia: fotografie z Cottingley (kap. 1) ostávajú bez náhrady cez `podla-verzie`. Rozhodol autor.
 - 2026-12-14 · Prechyľovanie ženských priezvisk podľa doterajšej praxe knihy, pozri [[styl/jazyk]]. Text knihy sa kvôli tomu nemení. Autor nechal prax na model.
+- 2026-12-14 · Šablóna bookly sa aktualizovala na 5.3.1 (najnovšia v Typst Universe). Vzhľad nadpisov kapitol ostáva ako v 5.1.1 (ovál na celú šírku textu, pozri `nadpis-kapitoly` v `styl.typ`). Rozhodol autor (aktualizácia), vzhľad zachovaný, aby sa kniha nezmenila.
+- 2026-12-15 · Kvôli čitateľnosti sa prestavujú len kap. 38 a ďalšie (39, 39b, 40, 41, 42). Predošlé kapitoly a epilóg ostávajú bez zmeny. Metóda: prestavať, nie prepísať. Žiadne nové fakty ani výklad, výhrada ostáva, ale raz a na svojom mieste. Ťažké miesto sa smie stručne vysvetliť, ak to dokladá prameň. Kontrola strojová a nezávislá kontrola vernosti. Rozhodol autor.
+- 2026-12-15 · Prestavba sa rozširuje na kap. 30 – 37 okrem 36 (Mary Celeste), rovnakým postupom ako pri kap. 38. Mená sa nevypúšťajú. Vecné chyby, ktoré pri kontrole vyjdú najavo, sa opravujú s prameňom. Rozhodol autor.
